@@ -1,4 +1,5 @@
 /* HDF créé par TheWorms */
+@import url("https://hdf.world/static/styles/postmod/style.css");
 :root{--hdf-accent:#9aa3ad;--hdf-accent-2:#d3d9de;--hdf-edge:#2a2c2f;--hdf-accent-soft:color-mix(in srgb, var(--hdf-accent) 55%, transparent);--hdf-pop:var(--hdf-pop-bg);--hdf-line:color-mix(in srgb, currentColor 15%, transparent);--hdf-soft:color-mix(in srgb, currentColor 7%, transparent);--hdf-hover:color-mix(in srgb, var(--hdf-accent) 16%, transparent);--hdf-radius:3px;--hdf-gap:8px;--hdf-pad:10px;--hdf-caps:uppercase;--hdf-track:.06em;--hdf-wrap:1680px;--hdf-side:245px;--hdf-card-gap:8px;--hdf-shadow:none}
 body{font-size:12px}
 html{scroll-behavior:smooth;-webkit-font-smoothing:antialiased}
@@ -1852,6 +1853,69 @@ html body .wbbm .wbbm-title{background:#16191e!important;color:var(--hdf-title)!
 html body .wbbm :is(input[type=text],textarea,.inp-text,[contenteditable]){background:var(--hdf-field)!important;color:var(--hdf-text)!important;border:1px solid rgba(255,255,255,.06)!important;border-radius:10px!important;box-shadow:var(--hdf-vol-in)!important}
 html body .wbbm :is(button,.wbb-button){background:var(--hdf-btn-bg)!important;color:var(--hdf-text)!important;border:0!important;border-radius:10px!important;box-shadow:var(--hdf-vol-btn)!important}
 html body .wbbm :is(button,.wbb-button):hover{background:var(--hdf-field)!important;box-shadow:var(--hdf-btn-in)!important;color:var(--hdf-title)!important}
+html body#forums #content table.forum_post tr.colhead_dark>td{display:flex!important;align-items:center!important;justify-content:space-between!important;flex-wrap:wrap!important;gap:8px 16px!important}
+html body#forums #content table.forum_post tr.colhead_dark>td>div{float:none!important;margin:0!important;min-width:0}
+html body#forums #content table.forum_post tr.colhead_dark>td>div[id^=bar]{margin-left:auto!important;justify-content:flex-end;flex-wrap:wrap}
+html body#forums #content table.forum_post tr.colhead_dark :is(input[type=button],input[type=submit],button){margin:0!important;padding:5px 12px!important;height:auto!important;min-height:0!important;border:0!important;border-radius:9px!important;background:var(--hdf-btn-bg)!important;background-image:none!important;box-shadow:var(--hdf-vol-btn)!important;color:var(--hdf-text)!important;font-size:12px!important;font-weight:700!important;line-height:1.3!important;cursor:pointer}
+html body#forums #content table.forum_post tr.colhead_dark :is(input[type=button],input[type=submit],button):hover{background:var(--hdf-field)!important;box-shadow:var(--hdf-btn-in)!important;color:var(--hdf-title)!important}
+html body#forums #content table.forum_post tr.colhead_dark input[value=Envoyer]{color:var(--hdf-title)!important}
+html body#forums #content table.forum_post tr.colhead_dark input[value=Annuler]:hover{color:#ff8f7f!important}
+html body#forums #content table.forum_post td.body :is(textarea,.wysibb){width:100%!important;box-sizing:border-box!important}
+html body#user form.settings_page .settings_tabs{display:flex!important;flex-wrap:wrap;justify-content:center;gap:8px;margin:0 0 var(--hdf-gap, 14px)!important;padding:10px!important;border-radius:14px;background:var(--hdf-card-bg);box-shadow:var(--hdf-vol)}
+html body#user form.settings_page .settings_tab{padding:8px 18px!important;border:0!important;border-radius:10px!important;background:var(--hdf-btn-bg)!important;background-image:none!important;box-shadow:var(--hdf-vol-btn)!important;color:var(--hdf-text)!important;font-size:12.5px!important;font-weight:700!important;cursor:pointer}
+html body#user form.settings_page .settings_tab:hover{background:var(--hdf-field)!important;box-shadow:var(--hdf-btn-in)!important;color:var(--hdf-title)!important}
+html body#user form.settings_page .settings_tab:is(.active,[aria-selected=true]){background:#16191e!important;box-shadow:inset 0 2px 5px rgba(0,0,0,.7),0 1px 0 rgba(255,255,255,.07)!important;color:var(--hdf-title)!important}
+html body#user form.settings_page table.user_options{width:100%!important;margin:0 0 var(--hdf-gap, 14px)!important;padding:8px 14px 12px!important;border:0!important;border-collapse:separate!important;border-spacing:0!important;border-radius:14px!important;background:var(--hdf-card-bg)!important;box-shadow:var(--hdf-vol)!important}
+html body#user form.settings_page table.user_options :is(tbody,tr){background:0 0!important;background-image:none!important}
+html body#user form.settings_page table.user_options td{padding:10px 12px!important;border:0!important;border-bottom:1px solid rgba(255,255,255,.04)!important;background:0 0!important;vertical-align:middle!important;color:var(--hdf-text)!important;font-family:inherit!important;font-size:13px!important}
+html body#user form.settings_page table.user_options tr:last-child>td{border-bottom:0!important}
+html body#user form.settings_page table.user_options tr:not(.colhead_dark):hover>td{background:rgba(255,255,255,.015)!important}
+html body#user form.settings_page table.user_options tr.colhead_dark>td{position:relative;padding:11px 16px 11px 24px!important;border:0!important;border-radius:12px!important;background:#16191e!important;box-shadow:inset 0 2px 5px rgba(0,0,0,.7),0 1px 0 rgba(255,255,255,.07)!important}
+html body#user form.settings_page table.user_options tr.colhead_dark>td::before{content:"";position:absolute;left:11px;top:25%;bottom:25%;width:3px;border-radius:2px;background:#5fbf86}
+html body#user form.settings_page table.user_options tr.colhead_dark strong{color:var(--hdf-title)!important;font-size:12px!important;text-transform:uppercase;letter-spacing:.1em}
+html body#user form.settings_page table.user_options tr.colhead_dark+tr>td{padding-top:14px!important}
+html body#user form.settings_page table.user_options td.label{width:240px!important;min-width:240px!important;max-width:240px!important;box-sizing:border-box!important;white-space:normal!important;overflow:visible!important;text-overflow:clip!important;text-align:right!important;padding-right:18px!important;vertical-align:top!important;padding-top:12px!important}
+html body#user form.settings_page table.user_options td.label,html body#user form.settings_page table.user_options td.label strong{color:var(--hdf-dim-2, var(--hdf-text))!important;font-size:12px!important;font-weight:700!important}
+html body#user form.settings_page table.user_options ul{list-style:none!important;margin:0!important;padding:0!important;display:flex;flex-direction:column;gap:6px}
+html body#user form.settings_page table.user_options li{list-style:none!important;margin:0!important;padding:0!important}
+html body#user form.settings_page table.user_options label{display:inline-flex;align-items:center;gap:7px;cursor:pointer;color:var(--hdf-text)!important}
+html body#user form.settings_page table.user_options input:is([type=checkbox],[type=radio]){accent-color:#5fbf86;width:15px;height:15px;margin:0 6px 0 0!important;vertical-align:middle;cursor:pointer}
+html body#user form.settings_page table.user_options td>input:is([type=checkbox],[type=radio])+label{vertical-align:middle}
+html body#user form.settings_page table.user_options :is(input[type=text],input[type=password],input[type=email],input[type=url],input[type=number],select,textarea){background:var(--hdf-field)!important;color:var(--hdf-text)!important;border:1px solid rgba(255,255,255,.06)!important;border-radius:10px!important;box-shadow:var(--hdf-vol-in)!important;padding:8px 12px!important;font-family:inherit!important;font-size:13px!important;max-width:100%;box-sizing:border-box}
+html body#user form.settings_page table.user_options :is(input[type=text],input[type=password],input[type=email],input[type=url]){width:min(460px,100%)!important}
+html body#user form.settings_page table.user_options select{min-width:180px;margin:2px 6px 2px 0!important}
+html body#user form.settings_page table.user_options :is(input,select,textarea):focus{border-color:rgba(95,191,134,.5)!important;outline:0!important}
+html body#user form.settings_page table.user_options input[type=file]{color:var(--hdf-dim)!important;font-size:12px!important}
+html body#user form.settings_page table.user_options input[type=file]::file-selector-button{background:var(--hdf-btn-bg);color:var(--hdf-text);border:0;border-radius:10px;box-shadow:var(--hdf-vol-btn);padding:7px 14px;margin-right:10px;cursor:pointer;font-weight:600}
+html body#user form.settings_page table.user_options :is(input[type=button],input[type=submit],button){background:var(--hdf-btn-bg)!important;color:var(--hdf-text)!important;border:0!important;border-radius:10px!important;box-shadow:var(--hdf-vol-btn)!important;padding:8px 16px!important;font-weight:700!important;cursor:pointer}
+html body#user form.settings_page table.user_options :is(input[type=button],input[type=submit],button):hover{background:var(--hdf-field)!important;box-shadow:var(--hdf-btn-in)!important;color:var(--hdf-title)!important}
+html body#user form.settings_page table.user_options a.brackets{color:var(--hdf-title)!important;text-decoration:none!important;font-size:12px}
+html body#user form.settings_page #css_gallery:not([style*=none]){display:flex;flex-wrap:wrap;gap:12px;margin-top:10px}
+html body#user form.settings_page #css_gallery .preview_wrapper{padding:8px;border-radius:12px;background:var(--hdf-field);box-shadow:var(--hdf-vol-in);text-align:center}
+html body#user form.settings_page #css_gallery img{border-radius:8px;max-width:160px}
+html body#user form.settings_page :is(input[type=submit],button[type=submit]):not(table *){background:var(--hdf-btn-bg)!important;color:var(--hdf-title)!important;border:0!important;border-radius:12px!important;box-shadow:var(--hdf-vol-btn)!important;padding:10px 22px!important;font-weight:800!important;cursor:pointer}
+html body#user form.settings_page :is(input[type=submit],button[type=submit]):not(table *):hover{background:var(--hdf-field)!important;box-shadow:var(--hdf-btn-in)!important}
+@media (max-width:760px){html body#user form.settings_page table.user_options tr:not(.colhead_dark){display:grid!important}
+html body#user form.settings_page table.user_options td.label{width:auto!important;text-align:left!important;padding-bottom:0!important;border-bottom:0!important}
+}
+html body#user form.settings_page table.user_options{display:table!important;table-layout:auto!important}
+html body#user form.settings_page table.user_options>tbody{display:table-row-group!important}
+html body#user form.settings_page table.user_options>tbody>tr{display:table-row!important;grid-template-columns:none!important}
+html body#user form.settings_page table.user_options>tbody>tr[style*=none],html body#user form.settings_page table.user_options[style*=none]{display:none!important}
+html body#user form.settings_page table.user_options>tbody>tr>td{display:table-cell!important;grid-column:auto!important}
+html body#user form.settings_page table.user_options>tbody>tr.colhead_dark>td{width:auto!important}
+html body#user form.settings_page table.user_options td.label{vertical-align:middle!important;padding-top:10px!important}
+html body#user form.settings_page table.user_options td.label:has(+td :is(textarea,.wysibb,ul,#css_gallery)){vertical-align:top!important;padding-top:14px!important}
+html body#user form.settings_page table.user_options td:not(.label) .wysibb{max-width:720px}
+@media (max-width:760px){html body#user form.settings_page table.user_options>tbody>tr:not(.colhead_dark){display:grid!important;grid-template-columns:minmax(0,1fr)!important}
+html body#user form.settings_page table.user_options>tbody>tr>td{display:block!important}
+html body#user form.settings_page table.user_options td.label{min-width:0!important;max-width:none!important}
+}
+html body #premenu .dropdown-submenu{min-width:190px!important;padding:6px!important;margin-top:6px!important;border:0!important;border-radius:12px!important;background:var(--hdf-card-bg)!important;background-image:none!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;box-shadow:var(--hdf-vol),0 12px 28px rgba(0,0,0,.55)!important}
+html body #premenu .dropdown-submenu::before{top:-10px!important;height:10px!important}
+html body #premenu .dropdown-submenu li{margin:0!important;padding:0!important;list-style:none!important}
+html body #premenu .dropdown-submenu a{display:block!important;padding:8px 12px!important;border:0!important;border-radius:8px!important;background:0 0!important;color:var(--hdf-text)!important;font-size:12.5px!important;font-weight:600!important;text-decoration:none!important;white-space:nowrap;transition:background .12s,color .12s}
+html body #premenu .dropdown-submenu a:hover:not(#_){background:var(--hdf-field)!important;box-shadow:var(--hdf-btn-in)!important;color:var(--hdf-title)!important}
 body #footer{margin-top:28px;padding:18px 12px 26px;border-top:1px solid var(--hdf-line);font-size:.85em;line-height:1.6;text-align:center;opacity:.8}
 body #footer p{margin:.4em 0}
 @media (max-width:1199px){body#index .thin{display:flex;flex-direction:column;gap:var(--hdf-gap);width:auto;max-width:none}
