@@ -6,6 +6,7 @@ Thèmes CSS (userstyles) par TheWorms.
 |---|---|---|---|
 | [linuxfr.org](https://linuxfr.org) | Sépia | [installer](https://raw.githubusercontent.com/TheWorms/CSS/main/LinuxFr/sepia.user.css) | [installer](https://raw.githubusercontent.com/TheWorms/CSS/main/LinuxFr/sepia.user.js) (facultatif) |
 | [distrowatch.com](https://distrowatch.com) | Hybride | [installer](https://raw.githubusercontent.com/TheWorms/CSS/main/DistroWatch/distrowatch.user.css) | [installer](https://raw.githubusercontent.com/TheWorms/CSS/main/DistroWatch/distrowatch.user.js) (nécessaire) |
+| HD-F | Metal (corail, bleu, vert, or) | [corail](https://raw.githubusercontent.com/TheWorms/CSS/main/HD-F/metal_corail.user.css) · [bleu](https://raw.githubusercontent.com/TheWorms/CSS/main/HD-F/metal_blue.user.css) · [vert](https://raw.githubusercontent.com/TheWorms/CSS/main/HD-F/metal_green.user.css) · [or](https://raw.githubusercontent.com/TheWorms/CSS/main/HD-F/metal_or.user.css) | — |
 
 ## Installer un thème dans Stylus
 
