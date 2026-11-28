@@ -1,7 +1,7 @@
 /* ==UserStyle==
 @name           HD-F Metal Corail
 @namespace      github.com/TheWorms/CSS
-@version        1.0.37
+@version        1.0.44
 @description    Thème sombre « metal » pour hdf.world, accent corail
 @author         TheWorms
 @homepageURL    https://github.com/TheWorms/CSS
@@ -2406,6 +2406,123 @@ html body#friends .sortable-list{margin:0!important;padding:0!important}
 html body#friends .sortable-list li{margin:0 0 6px!important;padding:9px 12px!important;border:0!important;border-radius:8px!important;background:var(--hdf-btn-bg)!important;box-shadow:var(--hdf-vol-btn)!important;color:var(--hdf-text)}
 html body#friends .sortable-list li.dragging{background:var(--hdf-field)!important;box-shadow:var(--hdf-btn-in)!important}
 html body#friends .modal-content .button-container{display:flex;justify-content:flex-end;gap:8px;margin-top:14px!important}
+html body#forums #content .forum_list{display:block!important;column-count:auto!important}
+html body#forums #content .forum_list>:is(h3,table.forum_index){grid-column:auto!important}
+html body#forums #content .forum_list>h3{justify-content:center;margin:0 0 12px!important;box-shadow:inset 0 2px 5px rgba(0,0,0,.55),inset 0-1px 0 rgba(255,255,255,.04),0 1px 0 rgba(255,255,255,.06)!important}
+html body#forums #content .forum_list>h3::before{display:none!important}
+html body#forums #content .forum_list>table.forum_index{display:block!important;width:100%!important;margin:0 0 22px!important;border:0!important;background:0 0!important;box-shadow:none!important;table-layout:auto!important}
+html body#forums #content .forum_list>table.forum_index>tbody{display:grid!important;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:12px}
+html body#forums #content .forum_list>table.forum_index tr.colhead{display:none!important}
+html body#forums #content .forum_list>table.forum_index tr:not(.colhead){display:grid!important;grid-template-columns:minmax(0,1fr) auto auto;grid-template-rows:auto 1fr auto;gap:8px 6px;padding:14px!important;border-radius:14px;background:var(--hdf-card-bg)!important;box-shadow:var(--hdf-vol);transition:box-shadow .2s ease,background .2s ease}
+html body#forums #content .forum_list>table.forum_index tr:not(.colhead):hover{background:var(--hdf-card-hover, var(--hdf-card-bg))!important;box-shadow:inset 0 2px 5px rgba(0,0,0,.55),inset 0-1px 0 rgba(255,255,255,.04),0 1px 0 rgba(255,255,255,.06)}
+html body#forums #content .forum_list>table.forum_index tr:not(.colhead)>td,html body#forums #content .forum_list>table.forum_index tr:not(.colhead):hover>td{display:block!important;width:auto!important;min-width:0;padding:0!important;border:0!important;border-radius:0!important;background:0 0!important;box-shadow:none!important}
+html body#forums #content .forum_list>table.forum_index tr:not(.colhead)>td:first-child{grid-column:1/-1;grid-row:1}
+html body#forums #content .forum_list>table.forum_index tr:not(.colhead)>td h4{margin:0!important;padding:0!important;font-size:14px!important;line-height:1.3;white-space:normal!important}
+html body#forums #content .forum_list>table.forum_index tr:not(.colhead)>td h4 a{color:var(--hdf-title)!important;font-weight:700!important}
+html body#forums #content .forum_list>table.forum_index tr:not(.colhead)>td h4 a[title]:not([title=""])::after{content:attr(title);display:block;margin-top:3px;color:var(--hdf-dim);font-size:11.5px;font-weight:400;line-height:1.35}
+html body#forums #content .forum_list>table.forum_index tr:has(.last_read)>td h4 a::before{content:"";display:inline-block;width:7px;height:7px;margin:0 7px 1px 0;border-radius:50%;vertical-align:middle;background:var(--hdf-title);box-shadow:0 0 0 2px var(--hdf-field)}
+html body#forums #content .forum_list>table.forum_index tr:not(.colhead)>td:nth-child(2){grid-column:1/-1;grid-row:2;display:flex!important;flex-direction:column!important;align-items:stretch!important;gap:4px;align-self:stretch;white-space:normal!important;padding:9px 12px!important;border-radius:10px!important;background:var(--hdf-field)!important;box-shadow:inset 0 2px 5px rgba(0,0,0,.55),inset 0-1px 0 rgba(255,255,255,.04),0 1px 0 rgba(255,255,255,.06)!important;color:var(--hdf-dim)!important;font-size:12px}
+html body#forums #content .forum_list>table.forum_index td>:is(.last_topic,.last_poster){flex:0 0 auto!important;float:none!important;display:block!important;align-self:stretch!important;width:auto!important;max-width:100%!important;margin:0!important;padding:0!important;text-align:left!important}
+html body#forums #content .forum_list>table.forum_index td>.last_topic{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+html body#forums #content .forum_list>table.forum_index td>.last_topic a{color:var(--hdf-text)!important;font-weight:600}
+html body#forums #content .forum_list>table.forum_index td>.last_read{display:none!important}
+html body#forums #content .forum_list>table.forum_index td>.last_poster{color:var(--hdf-dim)!important;font-size:11.5px}
+html body#forums #content .forum_list>table.forum_index td>.last_poster .time{color:var(--hdf-dim)!important;opacity:.8}
+html body#forums #content .forum_list>table.forum_index td>.last_poster .time::before{content:"· "}
+html body#forums #content .forum_list>table.forum_index tr:not(.colhead)>td.number_column{grid-row:3;align-self:end;width:auto!important;height:auto!important;padding:3px 10px!important;border-radius:999px!important;background:var(--hdf-btn-bg)!important;box-shadow:var(--hdf-vol-btn)!important;color:var(--hdf-text)!important;font-size:11.5px!important;font-weight:700;text-align:center!important;white-space:nowrap}
+html body#forums #content .forum_list>table.forum_index tr:not(.colhead)>td.number_column:nth-child(3){grid-column:2}
+html body#forums #content .forum_list>table.forum_index tr:not(.colhead)>td.number_column:nth-child(4){grid-column:3}
+html body#forums #content .forum_list>table.forum_index tr:not(.colhead)>td.number_column::before{color:var(--hdf-dim);font-weight:400;margin-right:4px}
+html body#forums #content .forum_list>table.forum_index tr:not(.colhead)>td.number_column:nth-child(3)::before{content:"Sujets"}
+html body#forums #content .forum_list>table.forum_index tr:not(.colhead)>td.number_column:nth-child(4)::before{content:"Msgs"}
+html body#forums #content .forum_list>table.forum_index tr:not(.colhead)>td:first-child,html body#forums #content .forum_list>table.forum_index tr:not(.colhead)>td:last-child{width:auto!important;border-radius:0!important}
+html body#forums #content .forum_list>table.forum_index tr:not(.colhead)>td.number_column:last-child{border-radius:999px!important}
+html body#forums #content .forum_list>table.forum_index tr:not(.colhead)>td h4{display:block!important;background:0 0!important;box-shadow:none!important;border-radius:0!important;text-align:left!important}
+html body#forums #content .forum_list>table.forum_index tr:not(.colhead)>td h4 a{font-size:14px!important}
+html body#forums #content .forum_list>table.forum_index tr:not(.colhead)>td:nth-child(2){justify-content:center;text-align:left!important}
+html body#forums #content .forum_list>table.forum_index tr:not(.colhead)>td.number_column::before{position:static!important;display:inline!important;inset:auto!important;width:auto!important;height:auto!important;z-index:auto!important;transform:none!important;background:0 0!important;font-size:11px!important;letter-spacing:0!important;text-transform:none!important}
+html body#forums #content:is(#content) .forum_list>table.forum_index tr:not(.colhead)>td:first-child{width:auto!important}
+html body#forums #content:is(#content) .forum_list>table.forum_index tr:not(.colhead)>td.number_column{display:block!important}
+html body#forums #content:is(#content) .forum_list>table.forum_index td>.last_poster{display:block!important}
+html body#forums #content .forum_list>table.forum_index tr:not(.colhead)>td:nth-child(2){justify-content:center!important}
+html body#forums #content .forum_list>table.forum_index>tbody{grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr))!important;gap:14px!important}
+html body#forums #content .forum_list>table.forum_index tr:not(.colhead){padding:16px 18px!important;gap:10px 8px!important}
+html body#forums #content .forum_list>table.forum_index tr:not(.colhead)>td h4,html body#forums #content .forum_list>table.forum_index tr:not(.colhead)>td h4 a{font-size:16px!important;letter-spacing:.01em}
+html body#forums #content .forum_list>table.forum_index tr:not(.colhead)>td h4 a[title]:not([title=""])::after{margin-top:5px;color:var(--hdf-text);opacity:.62;font-size:13px;line-height:1.45}
+html body#forums #content .forum_list>table.forum_index tr:not(.colhead)>td:nth-child(2){gap:6px!important;padding:11px 14px!important;font-size:13px!important}
+html body#forums #content .forum_list>table.forum_index td>.last_topic{white-space:normal!important;display:-webkit-box!important;-webkit-box-orient:vertical;-webkit-line-clamp:2;line-clamp:2;overflow:hidden}
+html body#forums #content .forum_list>table.forum_index td>.last_topic a{font-size:14px!important;line-height:1.4}
+html body#forums #content .forum_list>table.forum_index td>.last_poster{font-size:12.5px!important;opacity:1!important}
+html body#forums #content .forum_list>table.forum_index td>.last_poster .time{opacity:.75}
+html body#forums #content .forum_list>table.forum_index tr:not(.colhead)>td.number_column{padding:4px 12px!important;font-size:13px!important}
+html body#forums #content .forum_list>table.forum_index tr:not(.colhead)>td.number_column::before{font-size:12px!important}
+html body#forums #content .forum_list>h3{padding:12px 18px!important;font-size:.95rem!important}
+html body#forums #content:is(#content) .forum_list>table.forum_index>tbody{grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr))!important}
+html body#forums #content:is(#content) .forum_list>table.forum_index tr:not(.colhead){grid-template-columns:1fr 1fr!important;grid-template-rows:auto 1fr auto!important;gap:10px!important;padding:16px 18px 0!important;overflow:hidden}
+html body#forums #content:is(#content) .forum_list>table.forum_index tr:not(.colhead)>td.number_column{grid-row:2!important;align-self:end!important;display:flex!important;flex-direction:column-reverse;align-items:center;gap:3px;padding:10px 6px!important;border-radius:10px!important;background:rgba(0,0,0,.13)!important;box-shadow:inset 0 1px 3px rgba(0,0,0,.3),0 1px 0 rgba(255,255,255,.05)!important;color:var(--hdf-text)!important;font-size:20px!important;font-weight:700;line-height:1.1}
+html body#forums #content:is(#content) .forum_list>table.forum_index tr:not(.colhead)>td.number_column:nth-child(3){grid-column:1!important}
+html body#forums #content:is(#content) .forum_list>table.forum_index tr:not(.colhead)>td.number_column:nth-child(4){grid-column:2!important}
+html body#forums #content:is(#content) .forum_list>table.forum_index tr:not(.colhead)>td.number_column::before{margin:0!important;padding:0!important;border:0!important;border-radius:0!important;box-shadow:none!important;background:0 0!important;color:var(--hdf-dim)!important;font-size:10.5px!important;font-weight:400;letter-spacing:.08em!important;text-transform:uppercase!important}
+html body#forums #content:is(#content) .forum_list>table.forum_index tr:not(.colhead)>td.number_column:nth-child(4)::before{content:"Messages"}
+html body#forums #content:is(#content) .forum_list>table.forum_index tr:not(.colhead)>td:nth-child(2){grid-row:3!important;grid-column:1/-1!important;margin:4px -18px 0!important;padding:12px 18px 13px!important;border-radius:0!important;background:var(--hdf-card-head)!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.04)!important}
+html body#forums #content:is(#content) .forum_list>table.forum_index td>.last_topic{-webkit-line-clamp:1;line-clamp:1}
+html body#forums #content:is(#content) .forum_list>table.forum_index tr:not(.colhead)>td h4 a[title]:not([title=""])::after{min-height:2.9em}
+@media (min-width:1100px){html body#forums #content:is(#content) .forum_list{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;column-gap:18px!important;row-gap:0!important;align-items:start}
+html body#forums #content:is(#content) .forum_list>h3:nth-of-type(odd),html body#forums #content:is(#content) .forum_list>table.forum_index:nth-of-type(odd){grid-column:1!important}
+html body#forums #content:is(#content) .forum_list>h3:nth-of-type(even),html body#forums #content:is(#content) .forum_list>table.forum_index:nth-of-type(even){grid-column:2!important}
+html body#forums #content:is(#content) .forum_list>table.forum_index>tbody{grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr))!important}
+}
+html body#forums #content:is(#content) .forum_list>table.forum_index tr:not(.colhead){gap:12px 10px!important}
+html body#forums #content:is(#content) .forum_list>table.forum_index tr:not(.colhead)>td h4,html body#forums #content:is(#content) .forum_list>table.forum_index tr:not(.colhead)>td h4 a{font-size:15px!important}
+html body#forums #content:is(#content) .forum_list>table.forum_index tr:not(.colhead)>td h4 a[title]:not([title=""])::after{min-height:0;margin-top:4px;font-size:12.5px}
+html body#forums #content:is(#content) .forum_list>table.forum_index tr:not(.colhead)>td.number_column{padding:8px 6px!important;font-size:18px!important}
+html body#forums #content:is(#content) .forum_list>table.forum_index tr:not(.colhead)>td:nth-child(2){gap:3px!important;padding:10px 18px 12px!important}
+html body#forums #content:is(#content) .forum_list>table.forum_index tr:not(.colhead)>td:nth-child(2)::before{content:"Dernier sujet";color:var(--hdf-dim);font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;opacity:.8}
+html body#forums #content:is(#content) .forum_list>table.forum_index td>.last_topic a{font-size:13.5px!important}
+html body#forums #content:is(#content) .forum_list>table.forum_index td>.last_topic a:hover{color:var(--hdf-title)!important}
+html body#forums #content:is(#content) .forum_list>table.forum_index>tbody{row-gap:14px!important}
+html body#forums #content:is(#content) .forum_list>table.forum_index tr:not(.colhead){grid-row:span 3;grid-template-rows:subgrid!important;row-gap:12px!important;padding:0 18px!important}
+@media (min-width:1100px){html body#forums #content:is(#content) .forum_list>table.forum_index>tbody{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+}
+html body#forums #content:is(#content) .forum_list>table.forum_index tr:not(.colhead)>td:first-child{grid-row:1!important;margin:0-18px!important;padding:14px 18px 13px!important;background:var(--hdf-card-head)!important;box-shadow:inset 0-1px 0 rgba(0,0,0,.25),0 1px 0 rgba(255,255,255,.04)!important}
+html body#forums #content:is(#content) .forum_list>table.forum_index tr:not(.colhead)>td h4,html body#forums #content:is(#content) .forum_list>table.forum_index tr:not(.colhead)>td h4 a{font-size:16.5px!important;font-weight:800!important;line-height:1.25!important;letter-spacing:.01em}
+html body#forums #content:is(#content) .forum_list>table.forum_index tr:not(.colhead)>td h4 a{text-shadow:0 1px 2px rgba(0,0,0,.6)}
+html body#forums #content:is(#content) .forum_list>table.forum_index tr:not(.colhead)>td h4 a:hover{filter:brightness(1.2)}
+html body#forums #content:is(#content) .forum_list>table.forum_index tr:not(.colhead)>td h4 a[title]:not([title=""])::after{margin-top:5px;font-weight:400!important;font-size:12.5px;text-shadow:none;letter-spacing:0}
+html body#forums #content:is(#content) .forum_list>table.forum_index tr:not(.colhead)>td.number_column{align-self:center!important}
+html body#forums #content:is(#content) .forum_list>table.forum_index tr:not(.colhead)>td:nth-child(2){margin:0-18px!important;align-self:stretch!important}
+html body#forums #content:is(#content) .forum_list>table.forum_index tr:not(.colhead)>td:first-child{background:linear-gradient(180deg,rgba(255,255,255,.075),rgba(255,255,255,.025))!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.06),0 1px 0 rgba(0,0,0,.35)!important}
+html body#forums #content:is(#content) .forum_list>table.forum_index tr:not(.colhead)>td:nth-child(2){position:relative;padding-right:40px!important;background:rgba(0,0,0,.2)!important;box-shadow:inset 0 1px 0 rgba(0,0,0,.35),inset 0 2px 0 rgba(255,255,255,.03)!important}
+html body#forums #content:is(#content) .forum_list>table.forum_index tr:not(.colhead)>td:nth-child(2)::after{content:"›";position:absolute;right:16px;top:50%;transform:translateY(-50%);color:var(--hdf-dim);font-size:22px;line-height:1;opacity:.5;transition:opacity .2s,color .2s,right .2s}
+html body#forums #content:is(#content) .forum_list>table.forum_index tr:not(.colhead):hover>td:nth-child(2)::after{color:var(--hdf-title);opacity:1;right:12px}
+html body#forums #content:is(#content) .forum_list>table.forum_index tr:not(.colhead)>td h4 a{display:inline}
+html body#forums #content:is(#content) .forum_list>table.forum_index tr:not(.colhead):hover>td h4 a{filter:brightness(1.15)}
+html body#forums #content:is(#content) .forum_list>table.forum_index tr:not(.colhead)>td.number_column{background:rgba(255,255,255,.025)!important;box-shadow:inset 0 1px 3px rgba(0,0,0,.35),0 1px 0 rgba(255,255,255,.05)!important}
+html body#forums #content:is(#content) .forum_list>table.forum_index tr:not(.colhead)>td.number_column::before{margin-top:2px!important}
+html body#forums #content:is(#content) .forum_list>table.forum_index tr:not(.colhead)>td:nth-child(2)::before{margin-bottom:1px}
+html body#forums #content:is(#content) .forum_list>table.forum_index tr:not(.colhead){position:relative!important;grid-row:auto!important;height:190px;grid-template-columns:minmax(0,1fr) 84px!important;grid-template-rows:84px 1fr 1fr!important;gap:0!important;padding:0!important;overflow:visible!important}
+html body#forums #content:is(#content) .forum_list>table.forum_index tr:not(.colhead)>td{position:static!important;margin:0!important}
+html body#forums #content:is(#content) .forum_list>table.forum_index tr:not(.colhead)>td:first-child{grid-column:1/-1!important;grid-row:1!important;align-self:stretch!important;height:auto!important;overflow:hidden;margin:0!important;padding:13px 16px 10px!important;border-radius:14px 14px 0 0!important}
+html body#forums #content:is(#content) .forum_list>table.forum_index tr:not(.colhead)>td h4{position:static!important;overflow:hidden!important;white-space:nowrap!important;text-overflow:ellipsis!important}
+html body#forums #content:is(#content) .forum_list>table.forum_index tr:not(.colhead)>td h4 a{position:static!important}
+html body#forums #content:is(#content) .forum_list>table.forum_index tr:not(.colhead)>td h4 a[title]:not([title=""])::after{white-space:normal;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;min-height:0;margin-top:5px}
+html body#forums #content:is(#content) .forum_list>table.forum_index tr:not(.colhead):hover{grid-template-rows:minmax(84px,auto) 1fr 1fr!important}
+html body#forums #content:is(#content) .forum_list>table.forum_index tr:not(.colhead):hover>td:first-child{overflow:visible}
+html body#forums #content:is(#content) .forum_list>table.forum_index tr:not(.colhead):hover>td h4{white-space:normal!important;overflow:visible!important}
+html body#forums #content:is(#content) .forum_list>table.forum_index tr:not(.colhead):hover>td h4 a[title]:not([title=""])::after{-webkit-line-clamp:unset;display:block}
+html body#forums #content:is(#content) .forum_list>table.forum_index tr:not(.colhead)>td h4 a::before,html body#forums #content:is(#content) .forum_list>table.forum_index tr:has(.last_read)>td h4 a::before{content:""!important;display:block!important;position:absolute!important;inset:0!important;z-index:1;width:auto!important;height:auto!important;margin:0!important;border-radius:14px!important;background:0 0!important;box-shadow:none!important}
+html body#forums #content:is(#content) .forum_list>table.forum_index tr:has(.last_read)>td h4::before{content:"";display:inline-block;width:7px;height:7px;margin:0 8px 2px 0;border-radius:50%;vertical-align:middle;background:var(--hdf-title);box-shadow:0 0 0 2px var(--hdf-field)}
+html body#forums #content:is(#content) .forum_list>table.forum_index tr:not(.colhead)>td:nth-child(2){grid-column:1!important;grid-row:2/4!important;margin:0!important;position:relative!important;z-index:2;pointer-events:none;justify-content:center!important;padding:10px 34px 12px 16px!important;border-radius:0 0 0 14px!important;background:rgba(0,0,0,.2)!important;box-shadow:inset 0 1px 0 rgba(0,0,0,.35)!important}
+html body#forums #content:is(#content) .forum_list>table.forum_index tr:not(.colhead)>td:nth-child(2) a{pointer-events:auto}
+html body#forums #content:is(#content) .forum_list>table.forum_index td>.last_topic{position:static!important}
+html body#forums #content:is(#content) .forum_list>table.forum_index td>.last_topic a:hover::after{content:attr(data-title-plain);position:absolute;z-index:6;left:8px;bottom:calc(100% + 6px);width:max-content;max-width:min(420px,90vw);padding:7px 10px;border-radius:9px;background:#3a4350;box-shadow:0 6px 18px rgba(0,0,0,.55);color:var(--hdf-text);font-size:12.5px;font-weight:600;line-height:1.4;white-space:normal;pointer-events:none}
+html body#forums #content:is(#content) .forum_list>table.forum_index tr:not(.colhead)>td:nth-child(2)::after{right:14px}
+html body#forums #content:is(#content) .forum_list>table.forum_index tr:not(.colhead):hover>td:nth-child(2)::after{right:10px}
+html body#forums #content:is(#content) .forum_list>table.forum_index tr:not(.colhead)>td.number_column{grid-column:2!important;align-self:stretch!important;justify-content:center;padding:4px!important;border-radius:0!important;background:rgba(0,0,0,.28)!important;box-shadow:inset 1px 0 0 rgba(0,0,0,.35)!important;font-size:16px!important}
+html body#forums #content:is(#content) .forum_list>table.forum_index tr:not(.colhead)>td.number_column:nth-child(3){grid-column:2!important;grid-row:2!important;margin:0!important;box-shadow:inset 1px 0 0 rgba(0,0,0,.35),inset 0-1px 0 rgba(255,255,255,.05)!important}
+html body#forums #content:is(#content) .forum_list>table.forum_index tr:not(.colhead)>td.number_column:nth-child(4){grid-column:2!important;grid-row:3!important;margin:0!important;border-radius:0 0 14px 0!important}
+html body#forums #content:is(#content) .forum_list>table.forum_index tr:not(.colhead)>td.number_column::before{font-size:9.5px!important}
+html body#forums #content .thin>.forum_list+.linkbox{margin-top:0!important}
 body #footer{margin-top:28px;padding:18px 12px 26px;border-top:1px solid var(--hdf-line);font-size:.85em;line-height:1.6;text-align:center;opacity:.8}
 body #footer p{margin:.4em 0}
 @media (max-width:1199px){body#index .thin{display:flex;flex-direction:column;gap:var(--hdf-gap);width:auto;max-width:none}
