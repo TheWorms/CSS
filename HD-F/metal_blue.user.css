@@ -1,7 +1,7 @@
 /* ==UserStyle==
 @name           HD-F Metal Bleu
 @namespace      github.com/TheWorms/CSS
-@version        1.0.48
+@version        1.0.50
 @description    Thème sombre « metal » pour hdf.world, accent bleu
 @author         TheWorms
 @homepageURL    https://github.com/TheWorms/CSS
@@ -2614,6 +2614,51 @@ html body#forums #content table.forum_search_results tr:not(.colhead)>td:first-c
 html body#forums #content table.forum_search_results tr:not(.colhead)>td:first-child a{display:block;padding:0!important;border-radius:0!important;background:0 0!important;box-shadow:none!important;color:var(--hdf-title)!important;font-size:11.5px!important;font-weight:700;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 html body#forums #content table.forum_search_results tr:not(.colhead)>td:first-child a:hover{filter:brightness(1.2)}
 html body#forums #content table.forum_search_results tr:not(.colhead)>td:nth-child(2){padding:12px 16px 14px!important}
+html body#torrents #torrent_details blockquote[id^=mediainfo_] br{display:none!important}
+html body#torrents #torrent_details tr.torrent_row .team_name{display:inline-block!important;padding:2px 9px!important;border-radius:7px!important;font-size:11.5px!important;line-height:1.5!important;background:var(--hdf-field)!important;box-shadow:inset 0 1px 3px rgba(0,0,0,.55),0 1px 0 rgba(255,255,255,.05)!important;text-shadow:none!important;animation:none!important;border:0!important;filter:none!important;vertical-align:middle}
+html body#torrents #torrent_details tr.torrent_row .team_name.team_special{color:#d8b04a!important}
+html body#torrents #torrent_details tr.torrent_row .team_name::before,html body#torrents #torrent_details tr.torrent_row .team_name::after{content:none!important}
+html body#torrents #torrent_details tr.torrent_row td>span>img[src*=man-with-check]{margin:0 4px 0 0!important;top:0!important;vertical-align:middle!important}
+html body#torrents .box_tags .edit_tags_votes{display:inline-flex!important;align-items:center;gap:5px;letter-spacing:0!important;color:var(--hdf-text);font-size:11.5px;font-weight:700}
+html body#torrents .box_tags .edit_tags_votes a.brackets{display:inline-grid;place-items:center;width:18px;height:18px;padding:0!important;border-radius:5px;background:var(--hdf-btn-bg);box-shadow:var(--hdf-vol-btn);color:var(--hdf-dim)!important;font-size:10px;line-height:1;text-decoration:none!important}
+html body#torrents .box_tags .edit_tags_votes a.brackets::before,html body#torrents .box_tags .edit_tags_votes a.brackets::after{content:none!important}
+html body#torrents .box_tags .edit_tags_votes a.vote_tag_up:hover{background:var(--hdf-field);box-shadow:var(--hdf-btn-in);color:#6fa886!important}
+html body#torrents .box_tags .edit_tags_votes a.vote_tag_down:hover{background:var(--hdf-field);box-shadow:var(--hdf-btn-in);color:#e0605a!important}
+html body#torrents .box_tags ul.stats li{display:flex!important;align-items:center;justify-content:space-between;gap:8px}
+html body#torrents .box_tags ul.stats li>br{display:none}
+html body#torrents .box_tags ul.stats li>a{float:none!important}
+html body#torrents .box_tags ul.stats li>div{float:none!important}
+html body#torrents .album_votes .vote-buttons{display:flex;justify-content:center;gap:8px;font-size:0}
+html body#torrents .album_votes :is(.vote-buttons,.unvote-option) a.brackets{display:inline-block;padding:5px 12px;border-radius:8px;background:var(--hdf-btn-bg);box-shadow:var(--hdf-vol-btn);color:var(--hdf-text)!important;font-size:11.5px;font-weight:600;text-decoration:none!important}
+html body#torrents .album_votes :is(.vote-buttons,.unvote-option) a.brackets::before,html body#torrents .album_votes :is(.vote-buttons,.unvote-option) a.brackets::after{content:none!important}
+html body#torrents .album_votes .vote-buttons a.upvote:hover{background:var(--hdf-field);box-shadow:var(--hdf-btn-in);color:#6fa886!important}
+html body#torrents .album_votes .vote-buttons a.downvote:hover{background:var(--hdf-field);box-shadow:var(--hdf-btn-in);color:#e0605a!important}
+html body#torrents .album_votes .unvote-option a.brackets:hover{background:var(--hdf-field);box-shadow:var(--hdf-btn-in);color:var(--hdf-title)!important}
+html body#torrents .album_votes>br{display:none}
+html body#torrents .album_votes .vote_controls{margin-top:12px;text-align:center;color:var(--hdf-dim)}
+html body#torrents #content :is(table#collages,table#vote_matches){display:block!important;width:100%!important;margin:0 0 var(--hdf-gap, 14px)!important;padding:14px!important;border:0!important;border-radius:14px!important;background:var(--hdf-card-bg)!important;box-shadow:var(--hdf-vol)!important}
+html body#torrents #content :is(table#collages,table#vote_matches)>tbody{display:grid!important;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:8px;background:0 0!important}
+html body#torrents #content :is(table#collages,table#vote_matches) tr.colhead{grid-column:1/-1;display:flex!important;align-items:center;justify-content:space-between;gap:10px;margin-bottom:4px;padding:10px 14px;border-radius:10px;background:var(--hdf-field)!important;box-shadow:inset 0 2px 5px rgba(0,0,0,.55),inset 0-1px 0 rgba(255,255,255,.04),0 1px 0 rgba(255,255,255,.06)}
+html body#torrents #content :is(table#collages,table#vote_matches) tr.colhead>td{display:block!important;width:auto!important;padding:0!important;border:0!important;background:0 0!important;box-shadow:none!important;color:var(--hdf-title)!important;font-size:12px!important;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+html body#torrents #content :is(table#collages,table#vote_matches) tr.colhead>td:nth-child(2){color:var(--hdf-dim)!important;font-size:10.5px!important}
+html body#torrents #content :is(table#collages,table#vote_matches) tr.colhead a{color:inherit!important;text-decoration:none!important}
+html body#torrents #content table#vote_matches tr.colhead>td>a[onclick]{margin-left:8px;padding:3px 10px;border-radius:7px;background:var(--hdf-btn-bg);box-shadow:var(--hdf-vol-btn);color:var(--hdf-text)!important;font-size:10.5px;letter-spacing:.04em}
+html body#torrents #content table#vote_matches tr.colhead>td>a[onclick]:hover{background:var(--hdf-card-bg);box-shadow:var(--hdf-btn-in);color:var(--hdf-title)!important}
+html body#torrents #content :is(table#collages,table#vote_matches) tr:not(.colhead){display:flex!important;align-items:center;gap:10px;min-width:0;padding:9px 12px;border-radius:10px;background:var(--hdf-btn-bg)!important;box-shadow:var(--hdf-vol-btn);transition:background .15s,box-shadow .15s}
+html body#torrents #content :is(table#collages,table#vote_matches) tr:not(.colhead):hover{background:var(--hdf-field)!important;box-shadow:var(--hdf-btn-in)}
+html body#torrents #content :is(table#collages,table#vote_matches) tr.hidden{display:none!important}
+html body#torrents #content :is(table#collages,table#vote_matches) tr:not(.colhead)>td{display:block!important;width:auto!important;padding:0!important;border:0!important;background:0 0!important;box-shadow:none!important;min-width:0}
+html body#torrents #content table#collages tr:not(.colhead)>td:first-child{flex:1 1 auto;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+html body#torrents #content :is(table#collages,table#vote_matches) tr:not(.colhead) a{color:var(--hdf-text)!important;font-weight:600;text-decoration:none!important}
+html body#torrents #content :is(table#collages,table#vote_matches) tr:not(.colhead):hover td>a:first-of-type{color:var(--hdf-title)!important}
+html body#torrents #content table#collages tr:not(.colhead)>td.number_column{flex:0 0 auto;padding:2px 9px!important;border-radius:999px;background:var(--hdf-field)!important;box-shadow:inset 0 1px 3px rgba(0,0,0,.5)!important;color:var(--hdf-dim)!important;font-size:11px;font-weight:700}
+html body#torrents #content table#vote_matches tr:not(.colhead)>td{color:var(--hdf-dim)!important;font-size:12px;line-height:1.45}
+html body#torrents #content table#vote_matches tr:not(.colhead)>td a[dir]{color:var(--hdf-dim)!important;font-weight:400}
+html body#torrents #content table#vote_matches .like_ranks{display:inline-grid;place-items:center;min-width:24px;height:24px;margin-right:6px;border-radius:50%;background:var(--hdf-field);box-shadow:inset 0 1px 3px rgba(0,0,0,.55);color:var(--hdf-title);font-size:11px;font-weight:800}
+html body table.forum_post tr[id^=thanks_row_][style*=none]{display:none!important}
+html body#torrents #torrent_comments table.forum_post tr.colhead_dark a.brackets{display:inline-block;padding:2px 9px;border-radius:7px;background:var(--hdf-btn-bg);box-shadow:var(--hdf-vol-btn);color:var(--hdf-text)!important;font-size:10.5px;font-weight:600;text-decoration:none!important;text-transform:none}
+html body#torrents #torrent_comments table.forum_post tr.colhead_dark a.brackets::before,html body#torrents #torrent_comments table.forum_post tr.colhead_dark a.brackets::after{content:none!important}
+html body#torrents #torrent_comments table.forum_post tr.colhead_dark a.brackets:hover{background:var(--hdf-field);box-shadow:var(--hdf-btn-in);color:var(--hdf-title)!important}
 body #footer{margin-top:28px;padding:18px 12px 26px;border-top:1px solid var(--hdf-line);font-size:.85em;line-height:1.6;text-align:center;opacity:.8}
 body #footer p{margin:.4em 0}
 @media (max-width:1199px){body#index .thin{display:flex;flex-direction:column;gap:var(--hdf-gap);width:auto;max-width:none}
