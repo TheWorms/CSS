@@ -1,7 +1,7 @@
 /* ==UserStyle==
 @name           HD-F Metal Or
 @namespace      github.com/TheWorms/CSS
-@version        1.0.77
+@version        1.0.78
 @description    Thème sombre « metal » pour hdf.world, accent or
 @author         TheWorms
 @homepageURL    https://github.com/TheWorms/CSS
@@ -2935,6 +2935,9 @@ html body#torrents #content .thin:has(>.main_column>#torrent_details)>.main_colu
 html body#torrents #content .thin:has(>.main_column>#torrent_details)>.main_column>.torrent_description:has(>.body>div:first-child a:is([href*="imdb.com"],[href*="senscritique.com"],[href*="allocine.fr"],[href*="themoviedb.org"]))>.body a:not([href^=javascript]):hover img{opacity:1;transform:none}
 html body#torrents #content .thin:has(>.main_column>#torrent_details)>.main_column>.torrent_description:has(>.body>div:first-child a:is([href*="imdb.com"],[href*="senscritique.com"],[href*="allocine.fr"],[href*="themoviedb.org"]))>.body a:not([href^=javascript]):hover::before{opacity:0}
 }
+html body#torrents #torrent_details>tbody>tr.torrentdetails:not(.hidden){grid-column:1/-1!important;justify-self:stretch!important;width:auto!important;min-width:0!important;max-width:none!important;box-sizing:border-box!important}
+html body#torrents #torrent_details>tbody>tr.torrentdetails>td,html body#torrents #torrent_details>tbody>tr.torrentdetails>td>:is(div,blockquote,table){width:auto!important;max-width:none!important;min-width:0!important;box-sizing:border-box!important;float:none!important}
+html body#torrents #torrent_details>tbody>tr.torrentdetails>td{display:block!important}
 html body #content>.freeleech-banner{position:relative;box-sizing:border-box;overflow:hidden;margin:0 0 12px!important;padding:8px 20px 8px 40px!important;border:0!important;border-radius:12px!important;text-align:left!important;background:var(--hdf-card-head)!important;box-shadow:var(--hdf-vol)!important;color:var(--hdf-dim)!important;font-size:11.5px!important;line-height:1.55!important;animation:hdf-fl-drop .8s cubic-bezier(.2,.8,.2,1) .15s both}
 html body #content>.freeleech-banner>.banner-text{display:block!important;position:relative;z-index:1;color:inherit!important;font-size:inherit!important;font-weight:400!important}
 html body #content>.freeleech-banner{text-align:center!important;padding-left:20px!important;padding-right:20px!important}
