@@ -418,7 +418,11 @@ html body#chat #sb-messages>*,html body #shoutbox .message,html body #shoutbox l
 html body input[type=text],html body input[type=search],html body input[type=password],html body input[type=email],html body input[type=number],html body input[type=url],html body input:not([type]),html body textarea,html body select{border:0!important;border-radius:8px!important;background:var(--hdf-field)!important;color:var(--hdf-text)!important;box-shadow:inset 0 0 0 1px rgba(255,255,255,.08)!important;transition:box-shadow .15s ease,background-color .15s ease}
 html body input[type=text]:focus,html body input[type=search]:focus,html body input[type=password]:focus,html body input:not([type]):focus,html body textarea:focus,html body select:focus{outline:0!important;background:var(--hdf-field-focus)!important;box-shadow:inset 0 0 0 1px var(--hdf-mute)!important}
 html body input::placeholder,html body textarea::placeholder{color:var(--hdf-dim)!important}
-html body select option{background:var(--hdf-field);color:var(--hdf-text)}
+html body select{color-scheme:dark}
+html body select option,html body select optgroup{background:var(--hdf-field)!important;background-color:var(--hdf-field)!important;color:var(--hdf-text)!important;font-weight:600}
+html body select option:checked{background:#5fbf86!important;background-color:#5fbf86!important;color:#1b1e24!important}
+html body select option:hover{background-color:var(--hdf-card-hover)!important;color:var(--hdf-title)!important}
+html body select option:disabled{color:var(--hdf-dim)!important}
 html body#collage table.collage_table{display:block!important;width:100%!important;border:0!important;background:0 0!important}
 html body#collage table.collage_table>tbody{display:grid!important;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
 html body#collage table.collage_table tr.colhead{grid-column:1/-1;display:flex!important;flex-wrap:wrap;gap:8px;padding:0!important;background:0 0!important}
@@ -2647,9 +2651,22 @@ html body table.forum_post tr[id^=thanks_row_][style*=none]{display:none!importa
 html body#torrents #torrent_comments table.forum_post tr.colhead_dark a.brackets{display:inline-block;padding:2px 9px;border-radius:7px;background:var(--hdf-btn-bg);box-shadow:var(--hdf-vol-btn);color:var(--hdf-text)!important;font-size:10.5px;font-weight:600;text-decoration:none!important;text-transform:none}
 html body#torrents #torrent_comments table.forum_post tr.colhead_dark a.brackets::before,html body#torrents #torrent_comments table.forum_post tr.colhead_dark a.brackets::after{content:none!important}
 html body#torrents #torrent_comments table.forum_post tr.colhead_dark a.brackets:hover{background:var(--hdf-field);box-shadow:var(--hdf-btn-in);color:var(--hdf-title)!important}
-html body #content span[id^=thanks_][id*=_click_] a.brackets:not([onclick*="'add'"]):not(.disabled):not([href*=report]){background:linear-gradient(180deg,color-mix(in srgb,#e0605a 30%,#38414d),color-mix(in srgb,#e0605a 16%,#2f3640))!important;box-shadow:var(--hdf-vol-btn),inset 0 0 0 1px color-mix(in srgb,#e0605a 45%,transparent)!important;color:#f6d0cc!important}
-html body #content span[id^=thanks_][id*=_click_] a.brackets:not([onclick*="'add'"]):not(.disabled):not([href*=report])::before{color:#e0605a!important}
-html body #content span[id^=thanks_][id*=_click_] a.brackets:not([onclick*="'add'"]):not(.disabled):not([href*=report]):hover{background:color-mix(in srgb,#e0605a 18%,var(--hdf-field))!important;box-shadow:var(--hdf-btn-in),inset 0 0 0 1px color-mix(in srgb,#e0605a 55%,transparent)!important;color:#fff!important}
+html body #content#content#content span[id^=thanks][id*=_click] a.brackets:not([href*=report])::before{content:"♡"!important}
+html body #content#content#content span[id^=thanks][id*=_click] a.brackets:not([href*=report]){background:var(--hdf-btn-bg)!important;box-shadow:var(--hdf-vol-btn)!important;color:var(--hdf-text)!important}
+html body #content#content#content span[id^=thanks][id*=_click] a.brackets:not([href*=report]):hover{background:var(--hdf-field)!important;box-shadow:var(--hdf-btn-in)!important;color:var(--hdf-title)!important}
+html body #content#content#content span[id^=thanks][id*=_click] a.brackets[onclick*="'remove'"]:not([href*=report])::before{content:"♥"!important}
+html body #content#content#content table.forum_post:has(:is(tr,td)[id^=thanks]:not([id*=click]) a[href*="user.php"]) span[id^=thanks][id*=_click] a.brackets:not([href*=report]),html body #content#content#content span[id^=thanks][id*=_click] a.brackets[onclick*="'remove'"]:not([href*=report]){background:linear-gradient(180deg,color-mix(in srgb,#e0605a 30%,#38414d),color-mix(in srgb,#e0605a 16%,#2f3640))!important;box-shadow:var(--hdf-vol-btn),inset 0 0 0 1px color-mix(in srgb,#e0605a 45%,transparent)!important;color:#f6d0cc!important}
+html body #content#content#content table.forum_post:has(:is(tr,td)[id^=thanks]:not([id*=click]) a[href*="user.php"]) span[id^=thanks][id*=_click] a.brackets:not([href*=report])::before,html body #content#content#content span[id^=thanks][id*=_click] a.brackets[onclick*="'remove'"]:not([href*=report])::before{color:#e0605a!important}
+html body #content#content#content table.forum_post:has(:is(tr,td)[id^=thanks]:not([id*=click]) a[href*="user.php"]) span[id^=thanks][id*=_click] a.brackets:not([href*=report]):hover,html body #content#content#content span[id^=thanks][id*=_click] a.brackets[onclick*="'remove'"]:not([href*=report]):hover{background:color-mix(in srgb,#e0605a 18%,var(--hdf-field))!important;box-shadow:var(--hdf-btn-in),inset 0 0 0 1px color-mix(in srgb,#e0605a 55%,transparent)!important;color:#fff!important}
+html body #content#content#content table.forum_post:has(:is(tr,td)[id^=thanks]:not([id*=click]) a[href*="user.php"]) span[id^=thanks][id*=_click] a.brackets:not([href*=report])::before{content:"♥"!important;display:inline-block;color:#ff4d5e!important;font-size:15px!important;text-shadow:0 0 6px rgba(255,77,94,.75),0 0 1px rgba(255,255,255,.4);transform-origin:50% 60%;animation:hdf-heartbeat 1.4s ease-in-out infinite}
+html body #content#content#content table.forum_post:has(:is(tr,td)[id^=thanks]:not([id*=click]) a[href*="user.php"]) span[id^=thanks][id*=_click] a.brackets:not([href*=report]):hover::before{animation-duration:.7s}
+@keyframes hdf-heartbeat{0%,40%,to{transform:scale(1)}
+10%{transform:scale(1.3)}
+20%{transform:scale(1.05)}
+30%{transform:scale(1.22)}
+}
+@media (prefers-reduced-motion:reduce){html body #content#content#content table.forum_post:has(:is(tr,td)[id^=thanks]:not([id*=click]) a[href*="user.php"]) span[id^=thanks][id*=_click] a.brackets:not([href*=report])::before{animation:none!important}
+}
 @media (min-width:1100px){html body#torrents #content .thin:has(>.main_column>#torrent_details){display:grid!important;grid-template-columns:270px minmax(0,1fr) 290px!important;grid-auto-rows:auto;column-gap:20px!important;row-gap:12px!important;align-items:start}
 html body#torrents #content .thin:has(>.main_column>#torrent_details)>:is(.sidebar,.main_column,.header),html body#torrents #content .thin:has(>.main_column>#torrent_details)>.main_column>table.contentlayout,html body#torrents #content .thin:has(>.main_column>#torrent_details)>.main_column>table.contentlayout>tbody,html body#torrents #content .thin:has(>.main_column>#torrent_details)>.main_column>table.contentlayout>tbody>tr{display:contents!important}
 html body#torrents #content .thin:has(>.main_column>#torrent_details)>:is(br,.header>br){display:none!important}
@@ -3080,6 +3097,302 @@ html body#collage #content .thin:has(>.main_column>#discog_table):has(>.main_col
 html body#collage #content .thin:has(>.main_column>#discog_table):has(>.main_column>#coverart>ul.collage_images)>.main_column>#discog_table>tbody>tr.group_torrent:not(.hidden){margin-left:96px!important;grid-template-columns:minmax(0,1fr) 76px 0 42px 42px!important;column-gap:8px!important}
 html body#collage #content .thin:has(>.main_column>#discog_table):has(>.main_column>#coverart>ul.collage_images)>.main_column>#discog_table>tbody>tr.group_torrent:not(.hidden)>td.number_column:nth-child(3){visibility:hidden!important}
 }
+html body#collage #content .thin>form.create_form{display:block!important;max-width:none;margin:0!important;padding:8px!important;border-radius:14px!important;background:var(--hdf-card-bg)!important;box-shadow:var(--hdf-vol)!important}
+html body#collage #content .thin>form.create_form::before{content:"Créer une collection";display:flex;align-items:center;min-height:46px;padding:0 20px;margin-bottom:4px;border-radius:10px;background:var(--hdf-field);box-shadow:inset 0 2px 5px rgba(0,0,0,.55),inset 0-1px 0 rgba(255,255,255,.04),0 1px 0 rgba(255,255,255,.06);color:var(--hdf-title);font-size:11.5px;font-weight:700;letter-spacing:.09em;text-transform:uppercase}
+html body#collage #content .thin>form.create_form>table.layout,html body#collage #content .thin>form.create_form>table.layout>tbody{display:block!important;box-sizing:border-box!important;width:100%!important;max-width:none!important;margin:0!important;border:0!important;background:0 0!important}
+html body#collage #content .thin>form.create_form>table.layout>tbody>tr{display:grid!important;grid-template-columns:150px minmax(0,1fr)!important;align-items:center;column-gap:16px;box-sizing:border-box!important;width:100%!important;max-width:none!important;padding:10px 12px!important;border:0!important;background:0 0!important}
+html body#collage #content .thin>form.create_form>table.layout>tbody>tr>td{display:block!important;box-sizing:border-box!important;width:auto!important;min-width:0!important;max-width:none!important;padding:0!important;border:0!important;background:0 0!important}
+html body#collage #content .thin>form.create_form>table.layout>tbody>tr>td>:is(input[type=text],textarea,ul){width:100%!important;max-width:none!important}
+html body#collage #content .thin>form.create_form>table.layout>tbody>tr>td>ul{width:auto!important}
+html body#collage #content .thin>form.create_form>table.layout>tbody>tr>td.label{align-self:start;padding-top:10px!important;text-align:right!important;color:var(--hdf-dim)!important;font-size:10.5px!important;font-weight:700!important;letter-spacing:.1em;text-transform:uppercase;white-space:nowrap}
+html body#collage #content .thin>form.create_form>table.layout>tbody>tr>td.label strong{font-weight:inherit!important;color:inherit!important}
+html body#collage #content .thin>form.create_form>table.layout>tbody>tr>td[colspan]{grid-column:1/-1;text-align:center!important}
+html body#collage #content .thin>form.create_form>table.layout :is(input[type=text],textarea){display:block;box-sizing:border-box!important;width:100%!important;max-width:none!important}
+html body#collage #content .thin>form.create_form>table.layout textarea{min-height:180px;resize:vertical}
+html body#collage #content .thin>form.create_form>table.layout select{min-width:240px}
+html body#collage #content .thin>form.create_form>table.layout #personal{display:inline-block;margin-top:6px;color:var(--hdf-dim)!important;font-size:12px}
+html body#collage #content .thin>form.create_form>table.layout #personal.hidden{display:none!important}
+html body#collage #content .thin>form.create_form>table.layout>tbody>tr>td>br{display:none!important}
+html body#collage #content .thin>form.create_form>table.layout>tbody>tr>td>ul{display:grid!important;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:8px;margin:10px 0 0!important;padding:0!important;list-style:none!important}
+html body#collage #content .thin>form.create_form>table.layout>tbody>tr>td>ul>li{margin:0!important;padding:9px 12px!important;border-radius:10px;background:var(--hdf-field);box-shadow:inset 0 1px 3px rgba(0,0,0,.4),0 1px 0 rgba(255,255,255,.05);color:var(--hdf-dim)!important;font-size:11.5px!important;line-height:1.45;list-style:none!important}
+html body#collage #content .thin>form.create_form>table.layout>tbody>tr>td>ul>li::marker{content:none}
+html body#collage #content .thin>form.create_form>table.layout>tbody>tr>td>ul>li>strong{display:block;margin-bottom:2px;color:var(--hdf-text)!important;font-size:12.5px;font-weight:700}
+html body#collage #content .thin>form.create_form>table.layout>tbody>tr:has(>td[colspan] a[href*=rules]){padding-top:4px!important;padding-bottom:0!important}
+html body#collage #content .thin>form.create_form>table.layout>tbody>tr>td[colspan] strong{font-weight:400!important;color:var(--hdf-dim)!important;font-size:12px}
+html body#collage #content .thin>form.create_form>table.layout>tbody>tr>td[colspan] a{color:var(--hdf-text)!important;font-weight:600}
+html body#collage #content .thin>form.create_form>table.layout>tbody>tr>td[colspan] a:hover{color:var(--hdf-title)!important}
+html body#collage #content .thin>form.create_form>table.layout>tbody>tr>td[colspan] input[type=submit]{padding:9px 22px!important;font-size:13px!important}
+@media (max-width:700px){html body#collage #content .thin>form.create_form>table.layout>tbody>tr{grid-template-columns:minmax(0,1fr);row-gap:6px}
+html body#collage #content .thin>form.create_form>table.layout>tbody>tr>td.label{padding-top:0!important;text-align:left!important}
+html body#collage #content .thin>form.create_form>table.layout select{min-width:0;width:100%}
+}
+html body#collage #content .thin:not(:has(>.main_column))>.header>h2:has(a){display:flex!important;align-items:center;justify-content:center;gap:10px;margin:0!important;padding:12px 18px!important;border-radius:14px!important;background:var(--hdf-card-bg)!important;box-shadow:var(--hdf-vol)!important;color:var(--hdf-title)!important;font-size:1.05rem!important;font-weight:700!important;letter-spacing:.12em!important;text-transform:uppercase!important}
+html body#collage #content .thin:not(:has(>.main_column))>.header>h2:has(a)::before,html body#collage #content .thin:not(:has(>.main_column))>.header>h2:has(a)::after{content:""!important;flex:1 1 auto;max-width:120px;height:1px;border-radius:1px;background:linear-gradient(90deg,transparent,var(--hdf-title))}
+html body#collage #content .thin:not(:has(>.main_column))>.header>h2:has(a)::after{background:linear-gradient(90deg,var(--hdf-title),transparent)}
+html body#collage #content .thin:not(:has(>.main_column))>.header>h2:has(a) a{margin-left:.4em;color:var(--hdf-text)!important;text-decoration:none!important}
+html body#collage #content .thin:not(:has(>.main_column))>.header>h2:has(a) a:hover{color:var(--hdf-title)!important}
+html body#collage #content .thin:not(:has(>.main_column))>.header>br,html body#collage #content .thin:not(:has(>.main_column))>br{display:none!important}
+html body#collage #content .thin:not(:has(>.main_column))>.header>h2{margin-bottom:0!important}
+html body#collage #content .thin:not(:has(>.main_column))>:is(.header,.linkbox,div,form,.box,table){margin-top:12px!important;margin-bottom:0!important}
+html body#collage #content .thin:not(:has(>.main_column))>:first-child{margin-top:0!important}
+html body#collage #content .thin:not(:has(>.main_column))>div>form.search_form,html body#collage #content .thin:not(:has(>.main_column))>div>form.search_form>table{margin-top:0!important;margin-bottom:0!important}
+html body#collage #content form.search_form td.center>:is(input[type=submit],a.reset-button){display:inline-flex!important;align-items:center;justify-content:center;box-sizing:border-box!important;height:34px!important;margin:0 4px!important;padding:0 18px!important;line-height:1!important;vertical-align:middle}
+html body#collage #content .thin:not(:has(>.main_column))>.linkbox:not(:has(*)){display:none!important}
+html body#collage #content form.search_form table.layout td.label{color:var(--hdf-dim)!important;font-size:10.5px!important;font-weight:700!important;letter-spacing:.1em;text-transform:uppercase}
+html body#collage #content form.search_form input[type=radio]{accent-color:var(--hdf-title);margin:0 6px 0 0!important;vertical-align:-2px}
+html body#collage #content form.search_form tr#search_name_description td:not(.label){color:var(--hdf-dim-2)!important;font-size:12.5px}
+html body#collage #content form.search_form tr#categories td>div[style]{justify-content:flex-start!important;gap:6px!important;padding:8px!important}
+html body#collage #content form.search_form tr#categories td>div[style]>div{position:relative;display:block!important;margin:0!important}
+html body#collage #content form.search_form tr#categories td>div[style]>div>input[type=checkbox]{position:absolute!important;opacity:0!important;width:1px!important;height:1px!important;margin:0!important;pointer-events:none}
+html body#collage #content form.search_form tr#categories td>div[style]>div>span[id^=checkmark_]{display:none!important}
+html body#collage #content form.search_form tr#categories td>div[style]>div>label{display:inline-flex!important;align-items:center;gap:6px;padding:5px 14px!important;border-radius:999px;background:var(--hdf-btn-bg);box-shadow:var(--hdf-vol-btn);color:var(--hdf-text)!important;font-size:12px!important;font-weight:600;cursor:pointer;user-select:none}
+html body#collage #content form.search_form tr#categories td>div[style]>div>label:hover{background:var(--hdf-field);box-shadow:var(--hdf-btn-in);color:var(--hdf-title)!important}
+html body#collage #content form.search_form tr#categories td>div[style]>div:has(>input:checked)>label{background:var(--hdf-field);box-shadow:var(--hdf-btn-in);color:var(--hdf-title)!important}
+html body#collage #content form.search_form tr#categories td>div[style]>div:has(>input:checked)>label::before{content:"✓";font-size:11px}
+html body#collage #content form.search_form tr#categories td>div[style]>div>input:focus-visible+label{outline:2px solid var(--hdf-title);outline-offset:2px}
+html body#collage #content .thin:not(:has(>.main_column))>.box.pad:has(>h2){padding:18px 20px!important;text-align:center}
+html body#collage #content .thin:not(:has(>.main_column))>.box.pad>h2{margin:0 0 6px!important;padding:0!important;background:0 0!important;box-shadow:none!important;color:var(--hdf-title)!important;font-size:13px!important;font-weight:700!important;letter-spacing:.1em;text-transform:uppercase}
+html body#collage #content .thin:not(:has(>.main_column))>.box.pad>h2::before,html body#collage #content .thin:not(:has(>.main_column))>.box.pad>h2::after{content:none!important}
+html body#collage #content .thin:not(:has(>.main_column))>.box.pad>p{margin:0!important;color:var(--hdf-dim)!important;font-size:12.5px}
+html body#index #content table.horizontal-torrent-list td.cats_col{position:relative!important}
+html body#index #content table.horizontal-torrent-list td.cats_col>div[class*=cats_]{position:static!important}
+html body#index #content table.horizontal-torrent-list td.cats_col strong>a[href*="torrents.php?id="]{position:static!important}
+html body#index #content table.horizontal-torrent-list td.cats_col strong>a[href*="torrents.php?id="]::after{content:""!important;position:absolute!important;inset:0!important;z-index:20!important;border-radius:inherit;cursor:pointer}
+html body#index #content table.horizontal-torrent-list td.cats_col:hover strong>a[href*="torrents.php?id="]{color:var(--hdf-title)!important}
+html body#index #content table.horizontal-torrent-list td.cats_col *{pointer-events:none!important}
+html body#index #content table.horizontal-torrent-list td.cats_col strong>a[href*="torrents.php?id="]{pointer-events:auto!important}
+html body#torrents #content tr.torrent_row[id^=torrent]{scroll-margin-top:100000px!important}
+html:has(>body#torrents #content tr.torrent_row[id^=torrent]:target){scroll-snap-type:y mandatory;animation:hdf-unsnap 1.5s step-end forwards}
+@keyframes hdf-unsnap{to{scroll-snap-type:none}
+}
+html body#torrents #content #covers{scroll-snap-align:start;scroll-margin-top:32px}
+html body#index #content .sidebar>.box:has(>.center.pad>a[href*="torrents.php?id="]>img){position:relative!important;cursor:pointer}
+html body#index #content .sidebar>.box:has(>.center.pad>a[href*="torrents.php?id="]>img)>.center.pad>a[href*="torrents.php?id="]:has(>img){position:static!important}
+html body#index #content .sidebar>.box:has(>.center.pad>a[href*="torrents.php?id="]>img)>.center.pad>a[href*="torrents.php?id="]:has(>img)::after{content:""!important;position:absolute!important;inset:0!important;z-index:20!important;border-radius:inherit;cursor:pointer}
+html body#index #content .sidebar>.box:has(>.center.pad>a[href*="torrents.php?id="]>img) *{pointer-events:none!important}
+html body#index #content .sidebar>.box:has(>.center.pad>a[href*="torrents.php?id="]>img)>.center.pad>a[href*="torrents.php?id="]:has(>img),html body#index #content .sidebar>.box:has(>.center.pad>a[href*="torrents.php?id="]>img)>.center.pad>a:not([href*="torrents.php?id="]){pointer-events:auto!important}
+html body#index #content .sidebar>.box:has(>.center.pad>a[href*="torrents.php?id="]>img)>.center.pad>a:not([href*="torrents.php?id="]){position:relative!important;z-index:21!important}
+html body#index #content .sidebar>.box:has(>.center.pad>a[href*="torrents.php?id="]>img):hover>.center.pad>a[href*="torrents.php?id="]:not(:has(>img)){color:var(--hdf-title)!important}
+html body#index #content .box>ul.stats.nobullet:has(a[href*="stats.php"]){display:flex!important;flex-direction:column;gap:3px;margin:0!important;padding:8px!important;list-style:none!important}
+html body#index #content .box>ul.stats.nobullet:has(a[href*="stats.php"])>li{display:block!important;margin:0!important;padding:6px 10px!important;border:0!important;border-radius:8px;background:var(--hdf-field);box-shadow:inset 0 1px 3px rgba(0,0,0,.4),0 1px 0 rgba(255,255,255,.05);color:var(--hdf-text)!important;font-size:11.5px!important;line-height:1.45!important;font-variant-numeric:tabular-nums;list-style:none!important}
+html body#index #content .box>ul.stats.nobullet:has(a[href*="stats.php"])>li::marker{content:none}
+html body#index #content .box>ul.stats.nobullet:has(a[href*="stats.php"])>li>a.brackets{float:right;margin:0 0 0 6px!important;padding:1px 8px!important;border-radius:6px;background:var(--hdf-btn-bg);box-shadow:var(--hdf-vol-btn);color:var(--hdf-dim-2)!important;font-size:10px!important;font-weight:700;line-height:1.6;text-decoration:none!important}
+html body#index #content .box>ul.stats.nobullet:has(a[href*="stats.php"])>li>a.brackets::before,html body#index #content .box>ul.stats.nobullet:has(a[href*="stats.php"])>li>a.brackets::after{content:none!important}
+html body#index #content .box>ul.stats.nobullet:has(a[href*="stats.php"])>li>a.brackets:hover{background:var(--hdf-field);box-shadow:var(--hdf-btn-in);color:var(--hdf-title)!important}
+html body#index #content .box>ul.stats.nobullet:has(a[href*="stats.php"])>li>span.tooltip{font-weight:800}
+html body#index #content .box>ul.stats.nobullet:has(a[href*="stats.php"])>li:is(:nth-child(1),:nth-child(7),:nth-child(8),:nth-child(10))::before{display:block;margin:0 0 5px -10px;padding:0;color:var(--hdf-title);font-size:9.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase}
+html body#index #content .box>ul.stats.nobullet:has(a[href*="stats.php"])>li:nth-child(1)::before{content:"Membres"}
+html body#index #content .box>ul.stats.nobullet:has(a[href*="stats.php"])>li:nth-child(7)::before{content:"Requêtes"}
+html body#index #content .box>ul.stats.nobullet:has(a[href*="stats.php"])>li:nth-child(8)::before{content:"Torrents"}
+html body#index #content .box>ul.stats.nobullet:has(a[href*="stats.php"])>li:nth-child(10)::before{content:"Pairs"}
+html body#index #content .box>ul.stats.nobullet:has(a[href*="stats.php"])>li:is(:nth-child(1),:nth-child(7),:nth-child(8),:nth-child(10)){margin-top:22px!important}
+html body#index #content .box>ul.stats.nobullet:has(a[href*="stats.php"])>li:nth-child(1){margin-top:18px!important}
+html body#index #content .box>ul.stats.nobullet:has(a[href*="stats.php"])>li:is(:nth-child(1),:nth-child(7),:nth-child(8),:nth-child(10))::before{position:absolute;transform:translateY(-21px)}
+html body#index #content .box>ul.stats.nobullet:has(a[href*="stats.php"])>li{position:relative}
+html body#index #content .box>ul.stats.nobullet:has(a[href*="stats.php"])>li:is(:nth-child(2),:nth-child(8),:nth-child(10)){font-weight:700}
+html body#index #content #teamsList{display:flex!important;flex-direction:column;gap:3px;margin:0!important;padding:8px!important;list-style:none!important;counter-reset:hdf-team}
+html body#index #content #teamsList>li{position:relative;display:flex!important;flex-wrap:nowrap!important;align-items:center;gap:0!important;margin:0!important;padding:6px 8px!important;border:0!important;border-radius:8px!important;background:var(--hdf-btn-bg)!important;box-shadow:var(--hdf-vol-btn);font-size:0!important;line-height:0;list-style:none!important;opacity:1!important;counter-increment:hdf-team;transition:background .15s,box-shadow .15s}
+html body#index #content #teamsList>li::marker{content:none}
+html body#index #content #teamsList>li::before{content:counter(hdf-team);flex:none;display:grid;place-items:center;min-width:22px;height:20px;padding:0 4px;border-radius:6px;background:var(--hdf-field);box-shadow:inset 0 1px 3px rgba(0,0,0,.4),0 1px 0 rgba(255,255,255,.05);color:var(--hdf-dim-2);font-size:10.5px;font-weight:800;line-height:1;font-variant-numeric:tabular-nums}
+html body#index #content #teamsList>li:nth-child(-n+3)::before{color:#d8b04a}
+html body#index #content #teamsList>li>a{position:static!important;flex:1 1 auto;min-width:0;margin:0 0 0 9px!important;color:var(--hdf-text)!important;font-size:11.5px!important;font-weight:600;line-height:1.4;text-decoration:none!important}
+html body#index #content #teamsList>li>a::after{content:"";position:absolute;inset:0;border-radius:inherit}
+html body#index #content #teamsList>li:hover{background:var(--hdf-field)!important;box-shadow:var(--hdf-btn-in)}
+html body#index #content #teamsList>li:hover>a{color:var(--hdf-title)!important}
+html body#index #content #teamsList>li:hover::before{background:var(--hdf-btn-bg);box-shadow:var(--hdf-vol-btn);color:var(--hdf-title)}
+html body#index #content .sidebar>.box:has(#poll_container_home)>.pad>p:first-child{margin:0 0 8px!important;color:var(--hdf-text)!important;font-size:12.5px;line-height:1.45}
+html body#index #content .sidebar>.box:has(#poll_container_home)>.pad>br{display:none!important}
+html body#index #content #poll_container_home>form{display:flex!important;flex-direction:column;gap:3px;margin:0!important}
+html body#index #content #poll_container_home>form>br{display:none!important}
+html body#index #content #poll_container_home>form>input[type=radio]{position:absolute!important;opacity:0!important;width:1px!important;height:1px!important;margin:0!important;pointer-events:none}
+html body#index #content #poll_container_home>form>label{position:relative;display:flex!important;align-items:center;gap:8px;margin:0!important;padding:6px 10px!important;border-radius:8px;background:var(--hdf-btn-bg);box-shadow:var(--hdf-vol-btn);color:var(--hdf-dim-2)!important;font-size:11.5px!important;font-weight:600;line-height:1.35;cursor:pointer;user-select:none;transition:background .15s,box-shadow .15s,color .15s}
+html body#index #content #poll_container_home>form>label::before{content:"";flex:none;width:10px;height:10px;border-radius:50%;background:rgba(0,0,0,.35);box-shadow:inset 0 1px 2px rgba(0,0,0,.6),0 1px 0 rgba(255,255,255,.06)}
+html body#index #content #poll_container_home>form>label:hover{background:var(--hdf-field);box-shadow:var(--hdf-btn-in);color:var(--hdf-text)!important}
+html body#index #content #poll_container_home>form>input[type=radio]:checked+label{background:var(--hdf-field);box-shadow:var(--hdf-btn-in);color:var(--hdf-title)!important}
+html body#index #content #poll_container_home>form>input[type=radio]:checked+label::before{background:#5fbf86;box-shadow:0 0 0 3px rgba(95,191,134,.25)}
+html body#index #content #poll_container_home>form>input[type=radio]:focus-visible+label{outline:2px solid var(--hdf-title);outline-offset:2px}
+html body#index #content #poll_container_home>form>label[for$=_answer_0]{margin-top:8px!important;background:0 0;box-shadow:none;color:var(--hdf-dim)!important;font-style:italic;font-weight:400}
+html body#index #content #poll_container_home>form>label[for$=_answer_0]:hover{background:var(--hdf-btn-bg);box-shadow:var(--hdf-vol-btn)}
+html body#index #content #poll_container_home>form>input[type=button]{margin:10px 0 0!important;width:100%!important}
+html body#index #content .sidebar>.box:has(#poll_container_home)>.pad>div[style*=text-align]{margin-top:8px!important}
+html body#index #content .sidebar>.box:has(#poll_container_home)>.pad>div[style*=text-align]>a{display:block!important;padding:7px 12px!important;border:0!important;border-radius:9px!important;background:var(--hdf-btn-bg)!important;box-shadow:var(--hdf-vol-btn)!important;color:var(--hdf-text)!important;font-family:inherit!important;font-size:12px!important;font-weight:700!important;text-align:center;text-decoration:none!important;transform:none!important}
+html body#index #content .sidebar>.box:has(#poll_container_home)>.pad>div[style*=text-align]>a:hover{background:var(--hdf-field)!important;box-shadow:var(--hdf-btn-in)!important;color:var(--hdf-title)!important}
+html body#index #content :is(#latest_forums,#latest_comments)>table>tbody>tr>td{position:relative!important;cursor:pointer}
+html body#index #content :is(#latest_forums,#latest_comments)>table>tbody>tr>td>a:first-of-type{position:static!important}
+html body#index #content :is(#latest_forums,#latest_comments)>table>tbody>tr>td>a:first-of-type::after{content:""!important;position:absolute!important;inset:0!important;z-index:1!important;border-radius:inherit}
+html body#index #content :is(#latest_forums,#latest_comments)>table>tbody>tr>td>.last_poster{position:relative!important;z-index:2!important;pointer-events:none}
+html body#index #content :is(#latest_forums,#latest_comments)>table>tbody>tr>td>.last_poster a{pointer-events:auto}
+html body#index #content :is(#latest_forums,#latest_comments)>table>tbody>tr>td>:is(.pin-icon,.topic-new-badge){position:relative;z-index:0;pointer-events:none}
+html body#index #content :is(#latest_forums,#latest_comments)>table>tbody>tr:hover>td>a:first-of-type{color:var(--hdf-title)!important}
+html body#index #content .sidebar>.box:has(ul.poll) ul.poll{display:flex!important;flex-direction:column;gap:0;margin:0 0 10px!important;padding:0!important;list-style:none!important}
+html body#index #content .sidebar>.box:has(ul.poll) ul.poll>li{margin:0!important;padding:0!important;list-style:none!important}
+html body#index #content .sidebar>.box:has(ul.poll) ul.poll>li::marker{content:none}
+html body#index #content .sidebar>.box:has(ul.poll) ul.poll>li:not(.graph){margin-top:7px!important;color:var(--hdf-dim-2)!important;font-size:11.5px!important;font-weight:600;line-height:1.35!important}
+html body#index #content .sidebar>.box:has(ul.poll) ul.poll>li:not(.graph):first-child{margin-top:0!important}
+html body#index #content .sidebar>.box:has(ul.poll) ul.poll>li.graph{position:relative;display:block!important;height:8px!important;margin-top:4px!important;border-radius:999px;background:var(--hdf-field);box-shadow:inset 0 1px 3px rgba(0,0,0,.4),0 1px 0 rgba(255,255,255,.05);overflow:hidden;font-size:0!important;line-height:0!important}
+html body#index #content .sidebar>.box:has(ul.poll) ul.poll>li.graph>:is(.left_poll,.right_poll,br){display:none!important}
+html body#index #content .sidebar>.box:has(ul.poll) ul.poll>li.graph>.center_poll{display:block!important;height:100%!important;min-width:0;margin:0!important;padding:0!important;border-radius:999px;background:linear-gradient(90deg,rgba(95,191,134,.55),#5fbf86)!important;background-image:linear-gradient(90deg,rgba(95,191,134,.55),#5fbf86)!important;box-shadow:0 0 6px rgba(95,191,134,.35)}
+html body#index #content .sidebar>.box:has(ul.poll) ul.poll>li.user-voted-option{color:var(--hdf-title)!important;font-weight:800}
+html body#index #content .sidebar>.box:has(ul.poll) ul.poll>li.user-voted-option::after{content:"ton vote";display:inline-block;margin-left:6px;padding:0 7px;border-radius:999px;background:var(--hdf-field);box-shadow:inset 0 1px 3px rgba(0,0,0,.4),0 1px 0 rgba(255,255,255,.05);color:var(--hdf-title);font-size:9.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;vertical-align:1px}
+html body#index #content .sidebar>.box:has(ul.poll) ul.poll>li.user-voted-option+li.graph>.center_poll{background:linear-gradient(90deg,#c99a3a,#d8b04a)!important;background-image:linear-gradient(90deg,#c99a3a,#d8b04a)!important;box-shadow:0 0 6px rgba(216,176,74,.4)}
+html body#index #content .sidebar>.box:has(ul.poll)>.pad>strong{color:var(--hdf-dim)!important;font-size:10.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+html body#index #content .sidebar>.box:has(ul.poll)>.pad>div[style*=text-align]:has(input[type=button]){margin-top:8px!important}
+html body#index #content .sidebar>.box:has(ul.poll)>.pad>div[style*=text-align]>input[type=button]{width:100%!important}
+html body#torrents #content #ft_container table.layout:not(.cat_list),html body#torrents #content #ft_container table.layout:not(.cat_list)>tbody{box-sizing:border-box!important;width:100%!important;min-width:0!important;max-width:none!important}
+html body#torrents #content #ft_container table.layout:not(.cat_list)>tbody>tr:not(.hidden):not([style*=none]){box-sizing:border-box!important;width:100%!important;max-width:none!important;grid-template-columns:140px minmax(0,1fr)!important;padding:4px 0!important}
+html body#torrents #content #ft_container table.layout:not(.cat_list)>tbody>tr>td:not(.label){box-sizing:border-box!important;width:auto!important;max-width:none!important;min-width:0!important}
+html body#torrents #content #ft_container table.layout:not(.cat_list)>tbody>tr>td.label{color:var(--hdf-dim)!important;font-size:10.5px!important;font-weight:700!important;letter-spacing:.1em;text-transform:uppercase;white-space:nowrap}
+html body#torrents #content #ft_container table.layout:not(.cat_list)>tbody>tr>td :is(input[type=search],input[type=text],select){box-sizing:border-box!important;max-width:100%!important;margin-left:0!important;margin-right:0!important}
+html body#torrents #content #ft_container table.layout:not(.cat_list)>tbody>tr>td{overflow:visible}
+html body#torrents #content #ft_container table.layout:not(.cat_list) td.ft_description>div{display:flex!important;align-items:center;gap:10px!important;min-width:0;box-sizing:border-box!important;width:100%!important;padding-right:22px!important}
+html body#torrents #content #ft_container table.layout:not(.cat_list) td.ft_description>div>input[type=search]{flex:1 1 0!important;width:auto!important;min-width:0!important}
+html body#torrents #content #ft_container table.layout:not(.cat_list) td.ft_description>div>:is(label,span){flex:none!important;margin:0!important;white-space:nowrap}
+html body#torrents #content #ft_container table.layout:not(.cat_list) td.ft_description>div>.tooltip-description,html body#torrents #content #ft_container table.layout:not(.cat_list) td.ft_description .tooltip-description{position:static!important;inset:auto!important;transform:none!important;float:none!important;display:inline-block!important;margin:0!important;padding:0!important;line-height:1!important}
+html body#torrents #content #ft_container table.layout:not(.cat_list) td.ft_description>div>label{display:inline-flex!important;align-items:center;gap:6px;color:var(--hdf-dim-2)!important;font-size:12px}
+html body#torrents #content #ft_container table.layout:not(.cat_list)>tbody>tr>td :is(.nationality-filter-container,.external-ids-container,.ft_description>div,.ft_date_size,.ft_date_size>div){box-sizing:border-box!important;width:100%!important;max-width:none!important}
+html body#torrents #content #ft_container table.layout:not(.cat_list)>tbody>tr>td:has(>.tooltip-titre,>.tooltip-filelist,>.tooltip-description){position:relative!important}
+html body#torrents #content #ft_container table.layout:not(.cat_list)>tbody>tr>td:has(>.tooltip-titre,>.tooltip-filelist,>.tooltip-description) input[type=search]{padding-right:30px!important}
+html body#torrents #content #ft_container table.layout:not(.cat_list)>tbody>tr>td.ftb_searchstr>:not(.tooltip){box-sizing:border-box!important;width:100%!important;max-width:100%!important;margin:0!important}
+html body#torrents #content #ft_container table.layout:not(.cat_list)>tbody>tr>td>:is(.tooltip-titre,.tooltip-filelist),html body#torrents #content #ft_container table.layout:not(.cat_list)>tbody>tr>td.ftb_searchstr>.tooltip-description{position:absolute!important;right:10px;top:50%;transform:translateY(-50%);margin:0!important;color:var(--hdf-dim)!important;font-size:13px;line-height:1;cursor:help}
+html body#torrents #content #ft_container table.layout:not(.cat_list) .tooltip-description{color:var(--hdf-dim)!important;cursor:help}
+html body#torrents #content #ft_container table.layout:not(.cat_list) td.ft_title_filters{display:flex!important;flex-wrap:wrap;align-items:center;gap:6px;font-size:0!important}
+html body#torrents #content #ft_container table.layout:not(.cat_list) td.ft_title_filters>input[type=checkbox]{position:absolute!important;opacity:0!important;width:1px!important;height:1px!important;margin:0!important;pointer-events:none}
+html body#torrents #content #ft_container table.layout:not(.cat_list) td.ft_title_filters>label{display:inline-flex!important;align-items:center;gap:5px;margin:0!important;padding:4px 12px!important;border-radius:999px;background:var(--hdf-field);box-shadow:inset 0 1px 3px rgba(0,0,0,.4),0 1px 0 rgba(255,255,255,.05);color:var(--hdf-dim)!important;font-size:11.5px!important;font-weight:700;cursor:pointer;user-select:none}
+html body#torrents #content #ft_container table.layout:not(.cat_list) td.ft_title_filters>label:hover{background:var(--hdf-btn-bg);box-shadow:var(--hdf-vol-btn);color:var(--hdf-text)!important}
+html body#torrents #content #ft_container table.layout:not(.cat_list) td.ft_title_filters>input:checked+label{background:var(--hdf-btn-bg);box-shadow:var(--hdf-vol-btn);color:var(--hdf-title)!important}
+html body#torrents #content #ft_container table.layout:not(.cat_list) td.ft_title_filters>input:checked+label:hover{background:var(--hdf-field);box-shadow:var(--hdf-btn-in)}
+html body#torrents #content #ft_container table.layout:not(.cat_list) td.ft_title_filters>input:checked+label::before{content:"✓";font-size:10px}
+html body#torrents #content #ft_container table.layout:not(.cat_list) td.ft_title_filters>input:focus-visible+label{outline:2px solid var(--hdf-title);outline-offset:2px}
+html body#torrents #content #ft_container table.cat_list td{position:relative}
+html body#torrents #content #ft_container table.cat_list td>input[type=checkbox]{position:absolute!important;opacity:0!important;width:1px!important;height:1px!important;pointer-events:none}
+html body#torrents #content #ft_container table.cat_list td:has(input:checked) label::before{content:"✓ "}
+html body#torrents #content #ft_container table.cat_list td>label::after{content:"";position:absolute;inset:0;border-radius:inherit}
+html body#torrents #content #ft_container input[type=checkbox],html body#torrents #content #ft_container input[type=radio]{accent-color:#5fbf86}
+html body#torrents #content #ft_container table.cat_list:not(:has(td)){display:none!important}
+@media (min-width:1100px){html body#wiki #content .thin:has(>.sidebar):has(>.main_column){display:grid!important;grid-template-columns:minmax(0,1fr) 300px!important;gap:12px!important;align-items:start!important}
+html body#wiki #content .thin:has(>.sidebar):has(>.main_column)>.header{grid-column:1/-1!important;grid-row:1!important}
+html body#wiki #content .thin:has(>.sidebar):has(>.main_column)>.main_column{grid-column:1!important;grid-row:2!important;width:auto!important;min-width:0!important;margin:0!important;float:none!important}
+html body#wiki #content .thin:has(>.sidebar):has(>.main_column)>.sidebar{grid-column:2!important;grid-row:2!important;position:sticky!important;top:12px!important;display:flex!important;flex-direction:column;gap:12px;width:auto!important;margin:0!important;float:none!important}
+html body#wiki #content .thin:has(>.sidebar):has(>.main_column)>.sidebar>.box{grid-column:auto!important;grid-row:auto!important;margin:0!important}
+html body#wiki #content .thin:has(>.sidebar):has(>.main_column)>.sidebar>.box:has(form.search_form){order:1}
+html body#wiki #content .thin:has(>.sidebar):has(>.main_column)>.sidebar>.box.box_info{order:2}
+html body#wiki #content .thin:has(>.sidebar):has(>.main_column)>.sidebar>.box:has(>.body){order:3}
+html body#wiki #content .thin:has(>.sidebar):has(>.main_column)>.sidebar>.box:has(>.body)>.body{max-height:calc(100vh - 380px);min-height:160px;overflow-y:auto!important;scrollbar-width:thin}
+}
+html body#wiki #content .thin:has(>.sidebar):has(>.main_column)>.sidebar>.box{padding:8px!important;border-radius:14px!important;background:var(--hdf-card-bg)!important;box-shadow:var(--hdf-vol)!important}
+html body#wiki #content .thin:has(>.sidebar):has(>.main_column)>.sidebar>.box>.head{display:flex!important;align-items:center;min-height:40px;margin:0 0 8px!important;padding:0 16px!important;border-radius:10px!important;background:var(--hdf-field)!important;box-shadow:inset 0 2px 5px rgba(0,0,0,.55),inset 0-1px 0 rgba(255,255,255,.04),0 1px 0 rgba(255,255,255,.06)!important;color:var(--hdf-title)!important;font-size:11px!important;font-weight:700;letter-spacing:.09em;text-transform:uppercase;text-align:left!important}
+html body#wiki #content .thin:has(>.sidebar):has(>.main_column)>.sidebar>.box>.pad{padding:0 2px 2px!important}
+html body#wiki #content .thin:has(>.sidebar):has(>.main_column)>.sidebar>.box>.pad>br{display:none!important}
+html body#wiki #content .thin:has(>.sidebar):has(>.main_column)>.sidebar>.box>.pad>form.search_form input[type=search]{box-sizing:border-box!important;width:100%!important;margin:0 0 8px!important}
+html body#wiki #content .thin:has(>.sidebar):has(>.main_column)>.sidebar>.box>.pad>a.brackets{display:block!important;text-align:center}
+html body#wiki #content .thin:has(>.sidebar):has(>.main_column)>.sidebar>.box>.body{display:flex!important;flex-direction:column;gap:4px;padding:2px 4px 2px 2px!important}
+html body#wiki #content .thin:has(>.sidebar):has(>.main_column)>.sidebar>.box>.body>br{display:none!important}
+html body#wiki #content .thin:has(>.sidebar):has(>.main_column)>.sidebar>.box>.body>a{display:block!important;margin:0!important;padding:6px 10px!important;border:0!important;border-radius:8px;background:var(--hdf-btn-bg);box-shadow:var(--hdf-vol-btn);color:var(--hdf-text)!important;font-size:12px;font-weight:600;line-height:1.35;text-decoration:none!important}
+html body#wiki #content .thin:has(>.sidebar):has(>.main_column)>.sidebar>.box>.body>a:hover{background:var(--hdf-field);box-shadow:var(--hdf-btn-in);color:var(--hdf-title)!important}
+html body#wiki #content .thin:has(>.sidebar):has(>.main_column)>.sidebar>.box.box_info{padding:8px 10px 10px!important}
+html body#wiki #content .thin:has(>.sidebar):has(>.main_column)>.sidebar>.box.box_info::before{content:"Infos de l'article";display:flex;align-items:center;min-height:40px;margin:0 0 8px;padding:0 16px;border-radius:10px;background:var(--hdf-field);box-shadow:inset 0 2px 5px rgba(0,0,0,.55),inset 0-1px 0 rgba(255,255,255,.04),0 1px 0 rgba(255,255,255,.06);color:var(--hdf-title);font-size:11px;font-weight:700;letter-spacing:.09em;text-transform:uppercase}
+html body#wiki #content .thin:has(>.sidebar):has(>.main_column)>.sidebar>.box.box_info ul{margin:0!important;padding:0!important;list-style:none!important;opacity:1!important}
+html body#wiki #content .thin:has(>.sidebar):has(>.main_column)>.sidebar>.box.box_info>ul>li{margin:0 0 8px!important;list-style:none!important}
+html body#wiki #content .thin:has(>.sidebar):has(>.main_column)>.sidebar>.box.box_info>ul>li:has(#alias_){display:none!important}
+html body#wiki #content .thin:has(>.sidebar):has(>.main_column)>.sidebar>.box.box_info>ul>li>strong{display:block;margin:0 2px 5px;color:var(--hdf-dim)!important;font-size:10px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+html body#wiki #content .thin:has(>.sidebar):has(>.main_column)>.sidebar>.box.box_info>ul>li>ul{display:flex!important;flex-direction:row!important;flex-wrap:wrap!important;gap:5px!important}
+html body#wiki #content .thin:has(>.sidebar):has(>.main_column)>.sidebar>.box.box_info>ul>li>ul>li{display:inline-block!important;flex:none!important;width:auto!important;max-width:100%;margin:0!important;padding:4px 10px!important;border-radius:999px;background:var(--hdf-field);box-shadow:inset 0 1px 3px rgba(0,0,0,.4),0 1px 0 rgba(255,255,255,.05);color:var(--hdf-dim-2)!important;font-size:11.5px;line-height:1.35;list-style:none!important}
+html body#wiki #content .thin:has(>.sidebar):has(>.main_column)>.sidebar>.box.box_info li::marker{content:none}
+html body#wiki #content .thin:has(>.sidebar):has(>.main_column)>.main_column>.wiki_article>.pad{padding:18px 24px!important;line-height:1.6}
+html body#wiki #content .thin:has(>.sidebar):has(>.main_column)>.main_column>.wiki_article>.pad :is(font,span[style*=color]){color:inherit!important;font-size:inherit!important;font-style:inherit}
+html body#wiki #content .thin:has(>.sidebar):has(>.main_column)>.main_column>.wiki_article>.pad font[size="6"]{display:inline-block;margin:4px 0 2px;color:var(--hdf-title)!important;font-size:28px!important;letter-spacing:.06em}
+html body#wiki #content .thin:has(>.sidebar):has(>.main_column)>.main_column>.wiki_article>.pad>div[style*=center]:first-child{padding-bottom:6px}
+html body#wiki #content .thin:has(>.sidebar):has(>.main_column)>.main_column>.wiki_article>.pad>div[style*=center]:first-child font[size="4"]{display:block;color:var(--hdf-dim-2)!important;font-size:13.5px!important;font-weight:400}
+html body#wiki #content .thin:has(>.sidebar):has(>.main_column)>.main_column>.wiki_article>.pad>strong,html body#wiki #content .thin:has(>.sidebar):has(>.main_column)>.main_column>.wiki_article>.pad>font[size="3"]>div{display:flex!important;align-items:center;gap:10px;margin:18px 0 8px!important;color:var(--hdf-title)!important;font-size:11.5px!important;font-style:normal!important;font-weight:800;letter-spacing:.12em;text-align:left!important;text-transform:uppercase}
+html body#wiki #content .thin:has(>.sidebar):has(>.main_column)>.main_column>.wiki_article>.pad>strong::after,html body#wiki #content .thin:has(>.sidebar):has(>.main_column)>.main_column>.wiki_article>.pad>font[size="3"]>div::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,rgba(95,191,134,.5),transparent)}
+html body#wiki #content .thin:has(>.sidebar):has(>.main_column)>.main_column>.wiki_article>.pad>strong *,html body#wiki #content .thin:has(>.sidebar):has(>.main_column)>.main_column>.wiki_article>.pad>font[size="3"]>div *{font-style:normal!important}
+html body#wiki #content .thin:has(>.sidebar):has(>.main_column)>.main_column>.wiki_article>.pad>font[size="4"]>div{display:flex!important;align-items:center;justify-content:center;gap:12px;margin:26px 0 10px!important;color:#d8b04a!important;font-size:13px!important;font-weight:800;letter-spacing:.12em;text-transform:uppercase}
+html body#wiki #content .thin:has(>.sidebar):has(>.main_column)>.main_column>.wiki_article>.pad>font[size="4"]>div span{color:inherit!important}
+html body#wiki #content .thin:has(>.sidebar):has(>.main_column)>.main_column>.wiki_article>.pad>br+a,html body#wiki #content .thin:has(>.sidebar):has(>.main_column)>.main_column>.wiki_article>.pad>a:first-child{display:block!important;margin:0 0 4px!important;padding:7px 12px!important;border-radius:9px;background:var(--hdf-field);box-shadow:inset 0 1px 3px rgba(0,0,0,.4),0 1px 0 rgba(255,255,255,.05);color:var(--hdf-dim-2)!important;font-size:12.5px;font-weight:500;line-height:1.35;text-decoration:none!important}
+html body#wiki #content .thin:has(>.sidebar):has(>.main_column)>.main_column>.wiki_article>.pad>br+a:hover,html body#wiki #content .thin:has(>.sidebar):has(>.main_column)>.main_column>.wiki_article>.pad>a:first-child:hover{background:var(--hdf-btn-bg);box-shadow:var(--hdf-vol-btn);color:var(--hdf-title)!important}
+html body#wiki #content .thin:has(>.sidebar):has(>.main_column)>.main_column>.wiki_article>.pad>br+a+br{display:none!important}
+html body#wiki #content .thin:has(>.sidebar):has(>.main_column)>.header>br{display:none!important}
+html body#wiki #content .thin:has(>.sidebar):has(>.main_column)>.header{margin:0!important;display:grid;gap:12px}
+html body#wiki #content .thin:has(>.sidebar):has(>.main_column)>.header>*{margin:0!important}
+html body#wiki #content .thin:has(>.sidebar):has(>.main_column)>.main_column>.wiki_article>.pad>:is(strong,font)+br{display:none!important}
+html body#store #content .thin:has(>.advent-calendar-main)>br,html body#store #content .thin:has(>.advent-calendar-main)>.linkbox>br{display:none!important}
+html body#store #content .thin:has(>.advent-calendar-main)>*+*{margin-top:12px!important}
+html body#store #content .thin:has(>.advent-calendar-main)>.advent-header{margin:0!important;padding:14px 18px!important;border-radius:14px!important;background:var(--hdf-card-bg)!important;box-shadow:var(--hdf-vol)!important;color:var(--hdf-dim)!important;font-size:11px!important;letter-spacing:.35em;line-height:1.6;text-align:center!important}
+html body#store #content .thin:has(>.advent-calendar-main)>.advent-header>br{display:none!important}
+html body#store #content .thin:has(>.advent-calendar-main)>.advent-header>h1{display:flex;align-items:center;justify-content:center;gap:14px;margin:6px 0!important;padding:0!important;background:0 0!important;box-shadow:none!important;color:var(--hdf-title)!important;font-size:1.15rem!important;font-weight:800!important;letter-spacing:.14em!important;text-transform:uppercase;text-shadow:none!important}
+html body#store #content .thin:has(>.advent-calendar-main)>.advent-header>h1::before,html body#store #content .thin:has(>.advent-calendar-main)>.advent-header>h1::after{content:"";flex:0 1 110px;height:1px;background:linear-gradient(90deg,transparent,var(--hdf-title))}
+html body#store #content .thin:has(>.advent-calendar-main)>.advent-header>h1::after{transform:scaleX(-1)}
+html body#store #content .thin:has(>.advent-calendar-main)>.linkbox a[style*=orange]{background:var(--hdf-field)!important;box-shadow:var(--hdf-btn-in)!important;color:var(--hdf-title)!important}
+html body#store #content .thin:has(>.advent-calendar-main)>.alertbar{margin:12px 0 0!important;padding:14px 18px!important;border:0!important;border-radius:14px!important;background:var(--hdf-card-bg)!important;box-shadow:var(--hdf-vol)!important;color:var(--hdf-dim-2)!important;text-align:center!important}
+html body#store #content .thin:has(>.advent-calendar-main)>.alertbar h3{margin:0 0 6px!important;color:#d8b04a!important;font-size:14px!important;font-weight:800;letter-spacing:.04em}
+html body#store #content .thin:has(>.advent-calendar-main)>.alertbar p{margin:2px 0!important;color:var(--hdf-dim-2)!important;font-size:12.5px}
+html body#store #content .thin:has(>.advent-calendar-main)>.alertbar p strong{color:var(--hdf-text)!important}
+html body#store #content .thin:has(>.advent-calendar-main)>.advent-calendar-main{padding:12px!important;border-radius:14px!important;background:var(--hdf-card-bg)!important;box-shadow:var(--hdf-vol)!important}
+html body#store #content .thin:has(>.advent-calendar-main) .advent-calendar-grid{display:grid!important;grid-template-columns:repeat(auto-fill,minmax(128px,1fr))!important;gap:10px!important;margin:0!important;padding:0!important;background:0 0!important}
+html body#store #content .thin:has(>.advent-calendar-main) .advent-calendar-grid>.advent-day-box{position:relative;display:grid!important;grid-template-rows:auto 1fr auto auto;justify-items:center;align-items:center;gap:4px;box-sizing:border-box;width:auto!important;min-height:140px;height:auto!important;margin:0!important;padding:10px 8px 10px!important;border:0!important;border-radius:12px!important;background:var(--hdf-btn-bg)!important;box-shadow:var(--hdf-vol-btn)!important;color:var(--hdf-text)!important;text-align:center;transform:none!important;transition:filter .15s,box-shadow .15s;overflow:hidden}
+html body#store #content .thin:has(>.advent-calendar-main) .advent-calendar-grid>.advent-day-box>.advent-day-number{position:absolute;top:8px;left:10px;margin:0!important;padding:0!important;background:0 0!important;color:var(--hdf-dim-2)!important;font-size:18px!important;font-weight:800;line-height:1;font-variant-numeric:tabular-nums;text-shadow:none!important}
+html body#store #content .thin:has(>.advent-calendar-main) .advent-calendar-grid>.advent-day-box>.advent-day-icon{grid-row:2;margin:14px 0 0!important;font-size:30px!important;line-height:1;filter:none}
+html body#store #content .thin:has(>.advent-calendar-main) .advent-calendar-grid>.advent-day-box>.advent-day-gift-info{grid-row:3;margin:0!important;color:#d8b04a!important;font-size:12px!important;font-weight:800;line-height:1.3}
+html body#store #content .thin:has(>.advent-calendar-main) .advent-calendar-grid>.advent-day-box>.advent-day-label{grid-row:4;margin:0!important;padding:2px 10px!important;border-radius:999px;background:var(--hdf-field)!important;box-shadow:inset 0 1px 3px rgba(0,0,0,.4),0 1px 0 rgba(255,255,255,.05);color:var(--hdf-dim)!important;font-size:9.5px!important;font-weight:800;letter-spacing:.1em;text-transform:uppercase}
+html body#store #content .thin:has(>.advent-calendar-main) .advent-calendar-grid>.advent-day-box:is(.claimed,[data-state=claimed]){background:var(--hdf-field)!important;box-shadow:inset 0 2px 5px rgba(0,0,0,.55),inset 0-1px 0 rgba(255,255,255,.04),0 1px 0 rgba(255,255,255,.06)!important}
+html body#store #content .thin:has(>.advent-calendar-main) .advent-calendar-grid>.advent-day-box:is(.claimed,[data-state=claimed])>.advent-day-label{color:#6fa886!important}
+html body#store #content .thin:has(>.advent-calendar-main) .advent-calendar-grid>.advent-day-box:is(.claimed,[data-state=claimed])>.advent-day-label::before{content:"✓ "}
+html body#store #content .thin:has(>.advent-calendar-main) .advent-calendar-grid>.advent-day-box:is(.future,[data-state=future]){opacity:.5}
+html body#store #content .thin:has(>.advent-calendar-main) .advent-calendar-grid>.advent-day-box:is(.future,[data-state=future])>.advent-day-icon{font-size:22px!important;filter:grayscale(1)}
+html body#store #content .thin:has(>.advent-calendar-main) .advent-calendar-grid>.advent-day-box:is(.missed,.expired,[data-state=missed],[data-state=expired]){background:var(--hdf-field)!important;box-shadow:inset 0 1px 3px rgba(0,0,0,.4),0 1px 0 rgba(255,255,255,.05)!important;opacity:.55}
+html body#store #content .thin:has(>.advent-calendar-main) .advent-calendar-grid>.advent-day-box:is(.missed,.expired,[data-state=missed],[data-state=expired])>.advent-day-label{color:#e0605a!important}
+html body#store #content .thin:has(>.advent-calendar-main) .advent-calendar-grid>.advent-day-box:not(.claimed,.future,.missed,.expired):not([data-state=claimed],[data-state=future],[data-state=missed],[data-state=expired]){cursor:pointer;box-shadow:var(--hdf-vol-btn),0 0 0 0 rgba(95,191,134,.5)!important;animation:hdf-advent-glow 2.4s ease-in-out infinite}
+html body#store #content .thin:has(>.advent-calendar-main) .advent-calendar-grid>.advent-day-box:not(.claimed,.future,.missed,.expired):not([data-state=claimed],[data-state=future],[data-state=missed],[data-state=expired])>.advent-day-number{color:var(--hdf-title)!important}
+html body#store #content .thin:has(>.advent-calendar-main) .advent-calendar-grid>.advent-day-box:not(.claimed,.future,.missed,.expired):not([data-state=claimed],[data-state=future],[data-state=missed],[data-state=expired])>.advent-day-label{color:var(--hdf-title)!important}
+html body#store #content .thin:has(>.advent-calendar-main) .advent-calendar-grid>.advent-day-box:not(.claimed,.future,.missed,.expired):not([data-state=claimed],[data-state=future],[data-state=missed],[data-state=expired]):hover{filter:brightness(1.1)}
+@keyframes hdf-advent-glow{0%,to{box-shadow:var(--hdf-vol-btn),0 0 0 0 rgba(95,191,134,.45)}
+50%{box-shadow:var(--hdf-vol-btn),0 0 16px 2px rgba(95,191,134,.45)}
+}
+@media (prefers-reduced-motion:reduce){html body#store #content .thin:has(>.advent-calendar-main) .advent-calendar-grid>.advent-day-box{animation:none!important}
+}
+html body#store #content .thin:has(>.advent-calendar-main) .advent-calendar-grid>.advent-day-box:is([data-day="24"],[data-day="25"])>.advent-day-number{color:#d8b04a!important}
+html body#store #content .thin:has(>.advent-calendar-main) .advent-history{margin-top:14px}
+html body#store #content .thin:has(>.advent-calendar-main) .advent-history>h3{display:flex;align-items:center;min-height:40px;margin:0 0 8px!important;padding:0 16px!important;border-radius:10px;background:var(--hdf-field);box-shadow:inset 0 2px 5px rgba(0,0,0,.55),inset 0-1px 0 rgba(255,255,255,.04),0 1px 0 rgba(255,255,255,.06);color:var(--hdf-title)!important;font-size:11px!important;font-weight:700;letter-spacing:.09em;text-align:left!important;text-transform:uppercase}
+html body#store #content .thin:has(>.advent-calendar-main) .advent-history>ul{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:6px;max-width:none!important;margin:0!important;padding:0!important}
+html body#store #content .thin:has(>.advent-calendar-main) .advent-history>ul>li{margin:0!important;padding:8px 12px!important;border:0!important;border-radius:9px!important;background:var(--hdf-btn-bg)!important;box-shadow:var(--hdf-vol-btn)!important;color:var(--hdf-dim-2)!important;font-size:12px}
+html body#store #content .thin:has(>.advent-calendar-main) .advent-history>ul>li>strong{color:var(--hdf-text)!important}
+html body#store #content:has(#bonus_points) div:has(>.points-bonus-container){display:block!important;text-align:center!important}
+html body#store #content:has(#bonus_points) .points-bonus-container{position:relative;isolation:isolate;overflow:hidden;display:flex!important;flex-direction:column;align-items:center;justify-content:center;box-sizing:border-box;width:100%!important;min-width:0!important;max-width:none!important;min-height:150px;margin:0!important;padding:22px 28px!important;border:0!important;border-radius:14px!important;background:radial-gradient(60% 140%at 50% 0%,rgba(216,176,74,.16),transparent 70%),linear-gradient(110deg,rgba(95,191,134,.1),transparent 35%,transparent 65%,rgba(95,191,134,.1)),var(--hdf-card-bg)!important;background-size:100% 100%,220% 100%,auto!important;box-shadow:var(--hdf-vol)!important;animation:hdf-pb-flow 8s ease-in-out infinite}
+html body#store #content:has(#bonus_points) .points-bonus-container::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(100deg,transparent 35%,rgba(255,255,255,.07) 48%,rgba(255,230,160,.12) 50%,rgba(255,255,255,.07) 52%,transparent 65%);background-size:250% 100%;background-position:150%0;animation:hdf-pb-shine 5s ease-in-out infinite}
+html body#store #content:has(#bonus_points) .points-bonus-container::before{content:"🪙   ✦   🪙   ✦   🪙   ✦   🪙   ✦   🪙";position:absolute;left:0;right:0;bottom:-30px;z-index:-1;pointer-events:none;font-size:18px;letter-spacing:.6em;white-space:nowrap;text-align:center;opacity:0;animation:hdf-pb-coins 6s ease-in infinite}
+html body#store #content:has(#bonus_points) .points-bonus-header{margin:0 0 6px!important;color:var(--hdf-title)!important;font-size:1.15em!important;letter-spacing:.14em!important;text-transform:uppercase}
+html body#store #content:has(#bonus_points) .points-bonus-header .icon-money{display:inline-block;margin:0 8px!important;font-size:1em!important;animation:hdf-pb-bob 2.4s ease-in-out infinite}
+html body#store #content:has(#bonus_points) .points-bonus-header .icon-money:last-child{animation-delay:-1.2s}
+html body#store #content:has(#bonus_points) #bonus_points{margin:2px 0 12px!important;color:#d8b04a!important;font-size:3.2em!important;font-weight:900!important;letter-spacing:.01em!important;line-height:1.1;font-variant-numeric:tabular-nums;animation:hdf-pb-glow 3s ease-in-out infinite}
+html body#store #content:has(#bonus_points) .points-rate{display:inline-block;margin:0!important;padding:5px 14px!important;border-radius:999px;background:var(--hdf-field);box-shadow:inset 0 2px 5px rgba(0,0,0,.55),inset 0-1px 0 rgba(255,255,255,.04),0 1px 0 rgba(255,255,255,.06);color:var(--hdf-dim)!important}
+html body#store #content:has(#bonus_points) .points-rate-value{color:#6fa886!important}
+html body#store #content:has(#bonus_points) .points-rate-value::before{content:"▲ ";font-size:.8em}
+html body#store #content:has(#bonus_points)>:is(div,h1,h2,.store-category){margin-bottom:0!important}
+html body#store #content:has(#bonus_points)>*+:is(div,h1,h2,.store-category){margin-top:12px!important}
+html body#store #content:has(#bonus_points) .store-links,html body#store #content:has(#bonus_points) .store-links>.linkbox{margin:0!important}
+html body#store #content:has(#bonus_points)>div:has(>.points-bonus-container){margin:12px 0 0!important;padding:0!important}
+@keyframes hdf-pb-flow{0%,to{background-position:0 0,0 0,0 0}
+50%{background-position:0 0,100%0,0 0}
+}
+@keyframes hdf-pb-shine{0%,30%{background-position:150%0}
+70%,to{background-position:-50%0}
+}
+@keyframes hdf-pb-coins{0%{transform:translateY(0);opacity:0}
+20%{opacity:.14}
+80%{opacity:.1}
+to{transform:translateY(-190px);opacity:0}
+}
+@keyframes hdf-pb-bob{0%,to{transform:translateY(0) rotate(-6deg)}
+50%{transform:translateY(-4px) rotate(6deg)}
+}
+@keyframes hdf-pb-glow{0%,to{text-shadow:0 2px 8px rgba(0,0,0,.5),0 0 0 transparent}
+50%{text-shadow:0 2px 8px rgba(0,0,0,.5),0 0 22px rgba(216,176,74,.55)}
+}
+@media (prefers-reduced-motion:reduce){html body#store #content:has(#bonus_points) .points-bonus-container,html body#store #content:has(#bonus_points) .points-bonus-container::before,html body#store #content:has(#bonus_points) .points-bonus-container::after,html body#store #content:has(#bonus_points) .points-bonus-header .icon-money,html body#store #content:has(#bonus_points) #bonus_points{animation:none!important}
+}
+html body #head #userinfo_right .stat-item{position:relative!important;cursor:pointer}
+html body #head #userinfo_right .stat-item>a:first-child::after{content:"";position:absolute;inset:0;z-index:1;border-radius:inherit}
+html body #head #userinfo_right .stat-item>.stat{pointer-events:none}
 html body #content>.freeleech-banner{position:relative;box-sizing:border-box;overflow:hidden;margin:0 0 12px!important;padding:8px 20px 8px 40px!important;border:0!important;border-radius:12px!important;text-align:left!important;background:var(--hdf-card-head)!important;box-shadow:var(--hdf-vol)!important;color:var(--hdf-dim)!important;font-size:11.5px!important;line-height:1.55!important;animation:hdf-fl-drop .8s cubic-bezier(.2,.8,.2,1) .15s both}
 html body #content>.freeleech-banner>.banner-text{display:block!important;position:relative;z-index:1;color:inherit!important;font-size:inherit!important;font-weight:400!important}
 html body #content>.freeleech-banner{text-align:center!important;padding-left:20px!important;padding-right:20px!important}
