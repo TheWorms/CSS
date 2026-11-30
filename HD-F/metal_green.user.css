@@ -1,7 +1,7 @@
 /* ==UserStyle==
 @name           HD-F Metal Vert
 @namespace      github.com/TheWorms/CSS
-@version        1.0.126
+@version        1.0.127
 @description    Thème sombre « metal » pour hdf.world, accent vert
 @author         TheWorms
 @homepageURL    https://github.com/TheWorms/CSS
@@ -3341,6 +3341,11 @@ to{transform:translateY(-190px);opacity:0}
 html body #head #userinfo_right .stat-item{position:relative!important;cursor:pointer}
 html body #head #userinfo_right .stat-item>a:first-child::after{content:"";position:absolute;inset:0;z-index:1;border-radius:inherit}
 html body #head #userinfo_right .stat-item>.stat{pointer-events:none}
+html body #head #userinfo_right #stats_advent,html body #head #userinfo_right #stats_advent *{text-decoration:none!important}
+html body #head #userinfo_right #stats_advent.advent-state-claimed{--tint:#8a94a3}
+html body #head #userinfo_right #stats_advent.advent-state-claimed>.stat,html body #head #userinfo_right #stats_advent.advent-state-claimed>.stat a{color:var(--hdf-dim)!important;font-weight:600!important;filter:grayscale(1);opacity:.75}
+html body #head #userinfo_right #stats_advent.advent-state-claimed>.stat::before,html body #head #userinfo_right #stats_advent.advent-state-claimed>.stat::after,html body #head #userinfo_right #stats_advent.advent-state-claimed>.stat a::before,html body #head #userinfo_right #stats_advent.advent-state-claimed>.stat a::after{content:none!important;display:none!important}
+html body #head #userinfo_right #stats_advent.advent-state-claimed:hover>.stat,html body #head #userinfo_right #stats_advent.advent-state-claimed:hover>.stat a{opacity:1}
 html body #content>.freeleech-banner{position:relative;box-sizing:border-box;overflow:hidden;margin:0 0 12px!important;padding:8px 20px 8px 40px!important;border:0!important;border-radius:12px!important;box-shadow:var(--hdf-vol)!important;font-size:11.5px!important;line-height:1.55!important}
 html body #content>.freeleech-banner>.banner-text{display:block!important;position:relative;z-index:1;color:inherit!important;font-size:inherit!important;font-weight:400!important}
 html body #content>.freeleech-banner{text-align:center!important;padding-left:20px!important;padding-right:20px!important}
