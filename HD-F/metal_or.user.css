@@ -1,7 +1,7 @@
 /* ==UserStyle==
 @name           HD-F Metal Or
 @namespace      github.com/TheWorms/CSS
-@version        1.0.78
+@version        1.0.86
 @description    Thème sombre « metal » pour hdf.world, accent or
 @author         TheWorms
 @homepageURL    https://github.com/TheWorms/CSS
@@ -944,11 +944,11 @@ html body#forums #content .breadcrumbs+.linkbox:empty{display:none!important}
 html body#forums #content #reply_box>h3{display:flex!important;align-items:center;gap:10px;margin:0 0 10px!important;padding:10px 16px!important;border-radius:12px!important;background:#16191e!important;box-shadow:inset 0 2px 5px rgba(0,0,0,.7),0 1px 0 rgba(255,255,255,.07)!important;color:var(--hdf-title)!important;font-size:.8rem!important;font-weight:700!important;letter-spacing:.1em!important;text-transform:uppercase!important}
 html body#forums #content #reply_box>h3::before{content:"";width:0;height:1.1em;border-radius:2px;background:var(--hdf-title)}
 html body#forums #content #reply_box>.box{padding:16px 18px!important;border:0!important;border-radius:14px!important;background:var(--hdf-card-bg)!important;box-shadow:var(--hdf-vol)!important}
-html body#forums #content #reply_box :is([class*=toolbar i],[class*=bbcode i][class*=bar i],[class*=editor i][class*=bar i]){border:0!important;border-radius:10px 10px 0 0!important;background:var(--hdf-card-head)!important;box-shadow:inset 0-1px 0 rgba(0,0,0,.3)!important}
-html body#forums #content #reply_box :is([class*=toolbar i]) :is(button,a,span,select){border:0!important;border-radius:7px!important;background:0 0!important;box-shadow:none!important;color:var(--hdf-text)!important}
-html body#forums #content #reply_box :is([class*=toolbar i]) :is(button,a,span):hover{background:var(--hdf-field)!important;box-shadow:var(--hdf-btn-in)!important;color:var(--hdf-title)!important}
-html body#forums #content #reply_box textarea{width:100%!important;box-sizing:border-box!important;min-height:180px;padding:12px 14px!important;border:0!important;border-radius:0 0 10px 10px!important;background:var(--hdf-field)!important;box-shadow:var(--hdf-vol-in)!important;color:var(--hdf-text)!important;line-height:1.6!important}
-html body#forums #content #reply_box .textarea_wrap,html body#forums #content #reply_box .field_div{border:0!important;background:0 0!important}
+html body:is(#forums,#torrents) #content #reply_box :is([class*=toolbar i],[class*=bbcode i][class*=bar i],[class*=editor i][class*=bar i]){border:0!important;border-radius:10px 10px 0 0!important;background:var(--hdf-card-head)!important;box-shadow:inset 0-1px 0 rgba(0,0,0,.3)!important}
+html body:is(#forums,#torrents) #content #reply_box :is([class*=toolbar i]) :is(button,a,span,select){border:0!important;border-radius:7px!important;background:0 0!important;box-shadow:none!important;color:var(--hdf-text)!important}
+html body:is(#forums,#torrents) #content #reply_box :is([class*=toolbar i]) :is(button,a,span):hover{background:var(--hdf-field)!important;box-shadow:var(--hdf-btn-in)!important;color:var(--hdf-title)!important}
+html body:is(#forums,#torrents) #content #reply_box textarea{width:100%!important;box-sizing:border-box!important;min-height:180px;padding:12px 14px!important;border:0!important;border-radius:0 0 10px 10px!important;background:var(--hdf-field)!important;box-shadow:var(--hdf-vol-in)!important;color:var(--hdf-text)!important;line-height:1.6!important}
+html body:is(#forums,#torrents) #content #reply_box .textarea_wrap,html body:is(#forums,#torrents) #content #reply_box .field_div{border:0!important;background:0 0!important}
 html body#forums #content #reply_box :is(button,a,div,span)[class*=smiley i]:is([class*=btn i],[class*=button i],[class*=toggle i],[class*=trigger i]){padding:7px 14px!important;border:0!important;border-radius:10px!important;background:var(--hdf-btn-bg)!important;box-shadow:var(--hdf-vol-btn)!important;color:var(--hdf-text)!important;font-size:12px!important;font-weight:600!important}
 html body#forums #content #reply_box :is(button,a,div,span)[class*=smiley i]:is([class*=btn i],[class*=button i],[class*=toggle i],[class*=trigger i]):hover{background:var(--hdf-field)!important;box-shadow:var(--hdf-btn-in)!important;color:var(--hdf-title)!important}
 html body#forums #content .preview_submit{display:flex!important;align-items:center;justify-content:center;gap:10px;margin-top:14px!important}
@@ -2669,7 +2669,7 @@ html body#torrents #content .thin:has(>.main_column>#torrent_details) :is(.sideb
 html body#torrents #content .thin:has(>.main_column>#torrent_details)>.head:first-child{grid-column:1/-1;grid-row:1;margin:0!important}
 html body#torrents #content .thin:has(>.main_column>#torrent_details)>#legende_content_container{grid-column:1/-1;grid-row:2;margin:0!important}
 html body#torrents #content .thin:has(>.main_column>#torrent_details)::before{content:""!important;display:block!important;position:static!important;grid-column:1/-1!important;grid-row:3/8!important;align-self:stretch;z-index:0;border-radius:18px;background:var(--hdf-card-bg);box-shadow:var(--hdf-vol)}
-html body#torrents #content .thin:has(>.main_column>#torrent_details)>:is(.sidebar,.main_column,.header) *{position:relative}
+html body#torrents #content .thin:has(>.main_column>#torrent_details)>:is(.sidebar,.main_column,.header) :where(:not(#torrent_comments,#torrent_comments *)){position:relative}
 html body#torrents #content .thin:has(>.main_column>#torrent_details)>.sidebar>#covers{grid-column:1;grid-row:3/8;margin:20px 0 20px 20px!important;z-index:1;background:0 0!important;box-shadow:none!important;border:0!important}
 html body#torrents #content .thin:has(>.main_column>#torrent_details)>.sidebar>#covers>.head{order:2;display:flex!important;justify-content:center;padding:8px 0 0!important;background:0 0!important;box-shadow:none!important;border:0!important}
 html body#torrents #content .thin:has(>.main_column>#torrent_details)>.sidebar>#covers>.head strong{display:none}
@@ -2696,13 +2696,13 @@ html body#torrents #content .thin:has(>.main_column>#torrent_details) #plotcell 
 html body#torrents #content .thin:has(>.main_column>#torrent_details)>.sidebar>.box[id^=votes-]{grid-column:3;grid-row:3/5;margin:20px 20px 0 0!important;z-index:1}
 html body#torrents #content .thin:has(>.main_column>#torrent_details)>.sidebar>#tags{grid-column:3;grid-row:5/8;margin:0 20px 20px 0!important;z-index:1}
 html body#torrents #content .thin:has(>.main_column>#torrent_details)>.main_column>#torrent_details{grid-column:1/-1;grid-row:8;margin-top:0!important}
-html body#torrents #content .thin:has(>.main_column>#torrent_details)>.main_column>table.contentlayout>tbody>tr:nth-child(2)>td{grid-column:1/3;grid-row:9;display:block!important;padding:14px!important;border-radius:14px;background:var(--hdf-card-bg)!important;box-shadow:var(--hdf-vol)!important}
-html body#torrents #content .thin:has(>.main_column>#torrent_details)>.main_column>.torrent_description{grid-column:1/3;grid-row:10}
-html body#torrents #content .thin:has(>.main_column>#torrent_details)>.main_column>#collages{grid-column:1/3;grid-row:11}
-html body#torrents #content .thin:has(>.main_column>#torrent_details)>.main_column>#vote_matches{grid-column:1/3;grid-row:12}
-html body#torrents #content .thin:has(>.main_column>#torrent_details)>.main_column>#torrent_comments{grid-column:1/3;grid-row:13}
-html body#torrents #content .thin:has(>.main_column>#torrent_details)>.sidebar>#box_artists{grid-column:3;grid-row:9/11}
-html body#torrents #content .thin:has(>.main_column>#torrent_details)>.sidebar>#votes_ranks{grid-column:3;grid-row:11}
+html body#torrents #content .thin:has(>.main_column>#torrent_details)>.main_column>table.contentlayout>tbody>tr:nth-child(2)>td{grid-column:1/-1;grid-row:auto;order:1;display:block!important;padding:14px!important;border-radius:14px;background:var(--hdf-card-bg)!important;box-shadow:var(--hdf-vol)!important}
+html body#torrents #content .thin:has(>.main_column>#torrent_details)>.main_column>.torrent_description{grid-column:1/-1;grid-row:auto;order:4}
+html body#torrents #content .thin:has(>.main_column>#torrent_details)>.main_column>#collages{grid-column:1/-1;grid-row:auto;order:5}
+html body#torrents #content .thin:has(>.main_column>#torrent_details)>.main_column>#vote_matches{grid-column:1/-1;grid-row:auto;order:6}
+html body#torrents #content .thin:has(>.main_column>#torrent_details)>.main_column>#torrent_comments{grid-column:1/-1;grid-row:auto;order:7}
+html body#torrents #content .thin:has(>.main_column>#torrent_details)>.sidebar>#box_artists{grid-column:1/-1;grid-row:auto;order:2}
+html body#torrents #content .thin:has(>.main_column>#torrent_details)>.sidebar>#votes_ranks{grid-column:1/-1;grid-row:auto;order:3}
 html body#torrents #content .thin:has(>.main_column>#torrent_details)>.sidebar>.box:has(.toggle-vote-details){grid-column:3;grid-row:12}
 html body#torrents #content .thin:has(>.main_column>#torrent_details)>.sidebar>:is(#box_artists,#votes_ranks,.box:has(.toggle-vote-details)){align-self:start}
 }
@@ -2733,11 +2733,11 @@ html body#torrents #content .thin:has(>.main_column>#torrent_details) #imdbinfo 
 html body#torrents #content .thin:has(>.main_column>#torrent_details) #imdbinfo th::before,html body#torrents #content .thin:has(>.main_column>#torrent_details) #imdbinfo th::after{display:none!important;content:none!important}
 html body#torrents #content .thin:has(>.main_column>#torrent_details) #imdbinfo tr:first-child{padding:8px 12px}
 }
-@media (min-width:1100px){html body#torrents #content .thin:has(>.main_column>#torrent_details)>.sidebar>#covers{align-self:stretch!important}
-html body#torrents #content .thin:has(>.main_column>#torrent_details)>.sidebar>#covers>#covers{flex:1 1 auto!important;display:flex!important;flex-direction:column;min-height:0}
-html body#torrents #content .thin:has(>.main_column>#torrent_details)>.sidebar>#covers>#covers>#cover_div_0{flex:1 1 auto;display:block!important;position:relative!important;width:100%;aspect-ratio:2/3;min-height:0;padding:0!important}
+@media (min-width:1100px){html body#torrents #content .thin:has(>.main_column>#torrent_details)>.sidebar>#covers{align-self:start!important}
+html body#torrents #content .thin:has(>.main_column>#torrent_details)>.sidebar>#covers>#covers{flex:none!important;display:block!important}
+html body#torrents #content .thin:has(>.main_column>#torrent_details)>.sidebar>#covers>#covers>#cover_div_0{display:block!important;position:static!important;width:100%;aspect-ratio:auto;padding:0!important}
 html body#torrents #content .thin:has(>.main_column>#torrent_details)>.sidebar>#covers>#covers>#cover_div_0 :is(p,a,center,div,span){display:contents!important}
-html body#torrents #content .thin:has(>.main_column>#torrent_details)>.sidebar>#covers>#covers>#cover_div_0 img{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;max-width:none!important;object-fit:cover;object-position:center top;display:block!important}
+html body#torrents #content .thin:has(>.main_column>#torrent_details)>.sidebar>#covers>#covers>#cover_div_0 img{position:static!important;inset:auto!important;width:100%!important;height:auto!important;max-width:none!important;object-fit:contain;display:block!important}
 }
 @media (min-width:1100px){html body#torrents #content .thin:has(>.main_column>#torrent_details) #imdbinfo{display:block!important}
 html body#torrents #content .thin:has(>.main_column>#torrent_details) #imdbinfo>tbody{display:flex!important;flex-wrap:wrap!important;gap:8px;grid-template-columns:none!important}
@@ -2800,14 +2800,10 @@ html body#torrents #content .thin:has(>.main_column>#torrent_details)>.main_colu
 html body#torrents #content .thin:has(>.main_column>#torrent_details)>.main_column>.torrent_description:has(>.body>div:first-child a:is([href*="imdb.com"],[href*="senscritique.com"],[href*="allocine.fr"],[href*="themoviedb.org"]))>.body .bbcode_hide>a[href^=javascript]::before{content:"▶ ";font-size:9px}
 html body#torrents #content .thin:has(>.main_column>#torrent_details)>.main_column>.torrent_description:has(>.body>div:first-child a:is([href*="imdb.com"],[href*="senscritique.com"],[href*="allocine.fr"],[href*="themoviedb.org"]))>.body .bbcode_hide>blockquote:not(.hidden){order:7;flex:1 0 100%;margin-top:8px!important;font-size:13px}
 }
-@media (min-width:1100px){html body#torrents #content .thin:has(>.main_column>.torrent_description>.body>div:first-child a:is([href*="imdb.com"],[href*="senscritique.com"],[href*="allocine.fr"],[href*="themoviedb.org"])):has(>.main_column>#torrent_details)>.main_column>#collages{grid-row:10!important}
-html body#torrents #content .thin:has(>.main_column>.torrent_description>.body>div:first-child a:is([href*="imdb.com"],[href*="senscritique.com"],[href*="allocine.fr"],[href*="themoviedb.org"])):has(>.main_column>#torrent_details)>.main_column>#vote_matches{grid-row:11!important}
-html body#torrents #content .thin:has(>.main_column>.torrent_description>.body>div:first-child a:is([href*="imdb.com"],[href*="senscritique.com"],[href*="allocine.fr"],[href*="themoviedb.org"])):has(>.main_column>#torrent_details)>.main_column>#torrent_comments{grid-row:12!important}
-}
 @media (min-width:1100px){html body#torrents #content .thin:has(>.main_column>.torrent_description>.body>div:first-child a:is([href*="imdb.com"],[href*="senscritique.com"],[href*="allocine.fr"],[href*="themoviedb.org"])):has(>.main_column>#torrent_details) #imdbinfo>tbody>tr:first-child{display:none!important}
 }
-html body#torrents .main_column table#cast td{background:var(--hdf-btn-bg)!important;box-shadow:var(--hdf-vol-btn)!important}
-html body#torrents .main_column table#cast td:hover{background:var(--hdf-field)!important;box-shadow:var(--hdf-btn-in)!important}
+html body#torrents .main_column table#cast td{background:var(--hdf-field)!important;box-shadow:inset 0 2px 5px rgba(0,0,0,.55),inset 0-1px 0 rgba(255,255,255,.04),0 1px 0 rgba(255,255,255,.06)!important}
+html body#torrents .main_column table#cast td:hover{background:var(--hdf-btn-bg)!important;box-shadow:var(--hdf-vol-btn)!important}
 html body#torrents #content table.forum_post>tbody>tr>td.avatar,html body#torrents #content table.forum_post td.avatar{width:150px!important;padding:16px!important;border:0!important;vertical-align:top!important;background:0 0!important;background-image:none!important;background-color:transparent!important;box-shadow:none!important}
 html body#torrents #content table.forum_post td.avatar>div:first-child{padding:10px!important;border-radius:12px!important;text-align:center;background:rgba(0,0,0,.25)!important;box-shadow:inset 0 2px 5px rgba(0,0,0,.6),0 1px 0 rgba(255,255,255,.05)!important}
 html body#torrents #content table.forum_post td.avatar img{display:inline-block;max-width:100%!important;height:auto!important;border-radius:10px!important;box-shadow:none!important}
@@ -2828,10 +2824,7 @@ html body#torrents #box_artists ul#artist_list>li:first-child{margin-top:2px!imp
 html body#torrents #box_artists .artists_label{color:var(--hdf-dim)!important;font-size:10px!important;font-weight:700;letter-spacing:.12em!important;text-transform:uppercase}
 html body#torrents #box_artists ul#artist_list>li:not(:has(>.artists_label))>a{display:block;padding:6px 10px;border-radius:8px;color:var(--hdf-text)!important;font-weight:600;text-decoration:none!important;transition:background .15s}
 html body#torrents #box_artists ul#artist_list>li:not(:has(>.artists_label))>a:hover{background:var(--hdf-field);box-shadow:var(--hdf-btn-in);color:var(--hdf-title)!important}
-html body#torrents .main_column table#cast::before{content:"Distribution";display:block;margin:0 0 12px;padding:9px 14px;border-radius:10px;background:var(--hdf-field);box-shadow:inset 0 2px 5px rgba(0,0,0,.55),inset 0-1px 0 rgba(255,255,255,.04),0 1px 0 rgba(255,255,255,.06);color:var(--hdf-title);font-size:11.5px;font-weight:700;letter-spacing:.09em;text-transform:uppercase}
-@media (min-width:1100px){html body#torrents #content .thin:has(>.main_column>#torrent_details):has(table#cast)>.sidebar>#votes_ranks{grid-column:3;grid-row:9}
-html body#torrents #content .thin:has(>.main_column>#torrent_details):has(table#cast)>.sidebar>.box:has(.toggle-vote-details){grid-column:3;grid-row:10}
-}
+html body#torrents .main_column table#cast::before{content:"Distribution";display:block;margin:0 0 10px;padding:16px 20px;border-radius:10px;line-height:1.2;box-sizing:border-box;min-height:46px;background:var(--hdf-field);box-shadow:inset 0 2px 5px rgba(0,0,0,.55),inset 0-1px 0 rgba(255,255,255,.04),0 1px 0 rgba(255,255,255,.06);color:var(--hdf-title);font-size:11.5px;font-weight:700;letter-spacing:.09em;text-transform:uppercase}
 html body#torrents #torrent_details{display:block!important;padding:8px!important}
 html body#torrents #torrent_details>tbody{display:grid!important;gap:10px;align-items:stretch;grid-template-columns:repeat(auto-fill,minmax(min(100%,max(340px,calc((100% - 20px)/3 - 1px))),1fr))}
 html body#torrents #torrent_details tr.colhead_dark{display:flex!important;grid-column:1/-1;align-items:center;margin:0 0 2px;border-radius:10px;background:var(--hdf-field)!important;box-shadow:inset 0 2px 5px rgba(0,0,0,.55),inset 0-1px 0 rgba(255,255,255,.04),0 1px 0 rgba(255,255,255,.06)!important}
@@ -2911,22 +2904,13 @@ html body#torrents #box_artists ul#artist_list>li>.artists_label{font-size:10px!
 html body#torrents #box_artists ul#artist_list>li:not(:has(>.artists_label))>a{display:inline-block!important;padding:5px 12px!important;border-radius:999px!important;font-size:12px!important;line-height:1.4;font-weight:600!important;background:var(--hdf-btn-bg)!important;box-shadow:var(--hdf-vol-btn)!important;color:var(--hdf-text)!important;white-space:nowrap}
 html body#torrents #box_artists ul#artist_list>li:not(:has(>.artists_label))>a:hover{background:var(--hdf-field)!important;box-shadow:var(--hdf-btn-in)!important;color:var(--hdf-title)!important}
 html body#torrents #box_artists ul#artist_list>li>:not(a,.artists_label){display:none!important}
-@media (min-width:1100px){html body#torrents #content .thin:has(>.main_column>#torrent_details):has(table#cast):has(>.sidebar>#box_artists){grid-template-rows:repeat(10,auto) minmax(0,1fr)!important}
-html body#torrents #content .thin:has(>.main_column>#torrent_details):has(table#cast):has(>.sidebar>#box_artists)>.main_column>table.contentlayout>tbody>tr:nth-child(2)>td{grid-row:9/12!important;align-self:stretch!important;border-radius:14px 14px 0 0!important;padding-bottom:16px!important}
-html body#torrents #content .thin:has(>.main_column>#torrent_details):has(table#cast):has(>.sidebar>#box_artists)>.sidebar>#votes_ranks{grid-column:3!important;grid-row:9!important;align-self:start!important}
-html body#torrents #content .thin:has(>.main_column>#torrent_details):has(table#cast):has(>.sidebar>#box_artists)>.sidebar>.box:has(.toggle-vote-details){grid-column:3!important;grid-row:10!important;align-self:start!important}
-html body#torrents #content .thin:has(>.main_column>#torrent_details):has(table#cast):has(>.sidebar>#box_artists)>.sidebar>#box_artists{grid-column:1/3!important;grid-row:12!important;align-self:stretch!important;margin:-12px 0 0!important;padding:14px 16px 16px!important;border:0!important;border-radius:0 0 14px 14px!important;background:linear-gradient(rgba(0,0,0,.14),rgba(0,0,0,.14)),#2f3640!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.05),0 0 0 1px rgba(0,0,0,.32),0 10px 20px -10px rgba(0,0,0,.6)!important}
+@media (min-width:1100px){html body#torrents #content .thin:has(>.main_column>#torrent_details):has(table#cast):has(>.sidebar>#box_artists)>.sidebar>#box_artists{grid-column:1/-1!important;grid-row:auto!important;order:2;align-self:stretch!important;margin:-12px 0 0!important;padding:12px 14px 14px!important;border:0!important;border-radius:0 0 14px 14px!important;background:#2f3640!important;box-shadow:-1px 0 0 rgba(0,0,0,.32),1px 0 0 rgba(0,0,0,.32),0 1px 0 rgba(0,0,0,.32),inset 0-1px 0 rgba(0,0,0,.4),0 10px 20px -10px rgba(0,0,0,.6)!important}
+html body#torrents #content .thin:has(>.main_column>#torrent_details):has(table#cast):has(>.sidebar>#box_artists)>.sidebar>#box_artists ul#artist_list{padding:12px 14px!important;border-radius:12px;background:var(--hdf-field)!important;box-shadow:inset 0 2px 5px rgba(0,0,0,.55),inset 0-1px 0 rgba(255,255,255,.04),0 1px 0 rgba(255,255,255,.06)!important}
 html body#torrents #content .thin:has(>.main_column>#torrent_details):has(table#cast):has(>.sidebar>#box_artists)>.sidebar>#box_artists>.head{display:none!important}
-html body#torrents #content .thin:has(>.main_column>#torrent_details):has(table#cast):has(>.sidebar>#box_artists)>.main_column>.torrent_description{grid-row:13}
-html body#torrents #content .thin:has(>.main_column>#torrent_details):has(table#cast):has(>.sidebar>#box_artists)>.main_column>#collages{grid-row:14!important}
-html body#torrents #content .thin:has(>.main_column>#torrent_details):has(table#cast):has(>.sidebar>#box_artists)>.main_column>#vote_matches{grid-row:15!important}
-html body#torrents #content .thin:has(>.main_column>#torrent_details):has(table#cast):has(>.sidebar>#box_artists)>.main_column>#torrent_comments{grid-row:16!important}
-html body#torrents #content .thin:has(>.main_column>.torrent_description>.body>div:first-child a:is([href*="imdb.com"],[href*="senscritique.com"],[href*="allocine.fr"],[href*="themoviedb.org"])):has(>.main_column>#torrent_details):has(table#cast):has(>.sidebar>#box_artists)>.main_column>#collages{grid-row:13!important}
-html body#torrents #content .thin:has(>.main_column>.torrent_description>.body>div:first-child a:is([href*="imdb.com"],[href*="senscritique.com"],[href*="allocine.fr"],[href*="themoviedb.org"])):has(>.main_column>#torrent_details):has(table#cast):has(>.sidebar>#box_artists)>.main_column>#vote_matches{grid-row:14!important}
-html body#torrents #content .thin:has(>.main_column>.torrent_description>.body>div:first-child a:is([href*="imdb.com"],[href*="senscritique.com"],[href*="allocine.fr"],[href*="themoviedb.org"])):has(>.main_column>#torrent_details):has(table#cast):has(>.sidebar>#box_artists)>.main_column>#torrent_comments{grid-row:15!important}
+html body#torrents #content .thin:has(>.main_column>#torrent_details):has(table#cast):has(>.sidebar>#box_artists)>.main_column>table.contentlayout>tbody>tr:nth-child(2)>td{border-radius:14px 14px 0 0!important;padding-bottom:0!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.09),-1px 0 0 rgba(0,0,0,.32),1px 0 0 rgba(0,0,0,.32),0-1px 0 rgba(0,0,0,.32)!important}
 }
 html body #content{padding-top:0!important}
-@media (min-width:1100px){html body#torrents #content .thin:has(>.main_column>#torrent_details):has(>#legende_content_container[style*=none])>.head:first-child{margin-bottom:-12px!important}
+@media (min-width:1100px){html body#torrents #content .thin:has(>.main_column>#torrent_details):has(>#legende_content_container[style*=none])>.head:first-child{grid-row:1/3!important}
 }
 html body #head #userinfo_right .stat-item:hover{background:linear-gradient(180deg,color-mix(in srgb,var(--tint) 9%,#20252d),color-mix(in srgb,var(--tint) 20%,#262c35))!important;box-shadow:inset 0 2px 5px rgba(0,0,0,.55),inset 0-1px 0 rgba(255,255,255,.04),inset 0 0 0 1px color-mix(in srgb,var(--tint) 30%,transparent)!important}
 @media (min-width:1100px){html body#torrents #content .thin:has(>.main_column>#torrent_details)>.main_column>.torrent_description:has(>.body>div:first-child a:is([href*="imdb.com"],[href*="senscritique.com"],[href*="allocine.fr"],[href*="themoviedb.org"]))>.body a:not([href^=javascript]){position:relative!important}
@@ -2938,6 +2922,40 @@ html body#torrents #content .thin:has(>.main_column>#torrent_details)>.main_colu
 html body#torrents #torrent_details>tbody>tr.torrentdetails:not(.hidden){grid-column:1/-1!important;justify-self:stretch!important;width:auto!important;min-width:0!important;max-width:none!important;box-sizing:border-box!important}
 html body#torrents #torrent_details>tbody>tr.torrentdetails>td,html body#torrents #torrent_details>tbody>tr.torrentdetails>td>:is(div,blockquote,table){width:auto!important;max-width:none!important;min-width:0!important;box-sizing:border-box!important;float:none!important}
 html body#torrents #torrent_details>tbody>tr.torrentdetails>td{display:block!important}
+@media (min-width:1100px){html body#torrents #content .thin:has(>.main_column>#torrent_details)>.sidebar>.box:has(.toggle-vote-details),html body#torrents #content .thin:has(>.main_column>#torrent_details):has(table#cast):has(>.sidebar>#box_artists)>.sidebar>.box:has(.toggle-vote-details){grid-column:3!important;grid-row:5!important;align-self:start!important;margin:0 20px 0 0!important;z-index:1}
+html body#torrents #content .thin:has(>.main_column>#torrent_details)>.sidebar>.box:has(.toggle-vote-details)>.head{display:flex!important;align-items:center!important;justify-content:space-between!important;gap:8px}
+html body#torrents #content .thin:has(>.main_column>#torrent_details)>.sidebar>.box:has(.toggle-vote-details)>.head>strong{white-space:nowrap;font-size:10.5px!important;letter-spacing:.05em!important}
+html body#torrents #content .thin:has(>.main_column>#torrent_details)>.sidebar>.box:has(.toggle-vote-details)>.head>.toggle-vote-details{float:none!important;flex:none;white-space:nowrap}
+html body#torrents #content .thin:has(>.main_column>#torrent_details):has(>.sidebar>.box .toggle-vote-details):not(:has(>.sidebar>.box [id^=vote_details_content_]:not([style*=none])))>.sidebar>.box:has(.toggle-vote-details){height:40px!important;box-sizing:border-box!important;overflow:hidden!important}
+html body#torrents #content .thin:has(>.main_column>#torrent_details):has(>.sidebar>.box .toggle-vote-details):not(:has(>.sidebar>.box [id^=vote_details_content_]:not([style*=none])))>.sidebar>.box:has(.toggle-vote-details)>.head{display:flex!important;align-items:center!important;justify-content:space-between;height:100%!important;box-sizing:border-box!important;margin:0!important}
+html body#torrents #content .thin:has(>.main_column>#torrent_details):has(>.sidebar>.box .toggle-vote-details):not(:has(>.sidebar>.box [id^=vote_details_content_]:not([style*=none])))>.sidebar>#tags{grid-row:5/8!important;align-self:start!important;margin-top:52px!important}
+html body#torrents #content .thin:has(>.main_column>#torrent_details):has(>.sidebar>.box [id^=vote_details_content_]:not([style*=none]))>.sidebar>#tags{grid-row:6/8!important;align-self:start!important}
+}
+@media (min-width:1100px){html body#torrents #content .thin:has(>.main_column>#torrent_details)>.main_column>table.contentlayout>tbody>tr:nth-child(2)>td:not(:has(*)){display:none!important}
+html body#torrents #content .thin:has(>.main_column>#torrent_details)>.sidebar>#votes_ranks{display:flex!important;align-items:center;gap:14px;padding:8px!important;align-self:stretch!important}
+html body#torrents #content .thin:has(>.main_column>#torrent_details)>.sidebar>#votes_ranks>.head{flex:none;margin:0!important}
+html body#torrents #content .thin:has(>.main_column>#torrent_details)>.sidebar>#votes_ranks>.body{flex:1 1 auto;min-width:0;margin:0!important;padding:0!important}
+html body#torrents #content .thin:has(>.main_column>#torrent_details)>.sidebar>#votes_ranks #vote_rankings{display:flex;flex-wrap:wrap;gap:6px 18px;margin:0!important;padding:0!important}
+html body#torrents #content .thin:has(>.main_column>#torrent_details)>.sidebar>#votes_ranks #vote_rankings>li{margin:0!important;padding:0!important}
+}
+html body #content #reply_box :is(button,a,div,span)[class*=smiley i]:is([class*=btn i],[class*=button i],[class*=toggle i],[class*=trigger i]):not([class*=wysibb i]):not([class*=wbb i]):not(.wysibb *){display:none!important}
+html body#torrents .sidebar>.box:has(.toggle-vote-details)>[id^=vote_details_content_]{padding:6px 4px 4px!important;max-height:340px;overflow-y:auto;scrollbar-width:thin;scrollbar-color:rgba(255,255,255,.18) transparent}
+html body#torrents .sidebar>.box:has(.toggle-vote-details)>[id^=vote_details_content_] table,html body#torrents .sidebar>.box:has(.toggle-vote-details)>[id^=vote_details_content_] table>tbody{display:block!important;width:100%!important;border:0!important;background:0 0!important}
+html body#torrents .sidebar>.box:has(.toggle-vote-details)>[id^=vote_details_content_] table>tbody>tr{display:grid!important;grid-template-columns:minmax(0,1fr) auto;align-items:center;column-gap:8px;row-gap:1px;padding:6px 10px!important;margin:0 0 4px!important;border:0!important;border-radius:9px;background:rgba(0,0,0,.16)!important;box-shadow:inset 0 1px 3px rgba(0,0,0,.4),0 1px 0 rgba(255,255,255,.05)!important;transition:background .15s}
+html body#torrents .sidebar>.box:has(.toggle-vote-details)>[id^=vote_details_content_] table>tbody>tr:last-child{margin-bottom:0!important}
+html body#torrents .sidebar>.box:has(.toggle-vote-details)>[id^=vote_details_content_] table>tbody>tr:hover{background:var(--hdf-field)!important}
+html body#torrents .sidebar>.box:has(.toggle-vote-details)>[id^=vote_details_content_] table>tbody>tr:first-child:not(:has(a)){display:none!important}
+html body#torrents .sidebar>.box:has(.toggle-vote-details)>[id^=vote_details_content_] table>tbody>tr>td{display:block!important;padding:0!important;border:0!important;background:0 0!important;min-width:0;font-size:12px!important;line-height:1.35}
+html body#torrents .sidebar>.box:has(.toggle-vote-details)>[id^=vote_details_content_] table>tbody>tr>td:first-child{grid-column:1;grid-row:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+html body#torrents .sidebar>.box:has(.toggle-vote-details)>[id^=vote_details_content_] table>tbody>tr>td:first-child a{text-decoration:none!important}
+html body#torrents .sidebar>.box:has(.toggle-vote-details)>[id^=vote_details_content_] table>tbody>tr>td:nth-child(2){grid-column:2;grid-row:1/3;align-self:center}
+html body#torrents .sidebar>.box:has(.toggle-vote-details)>[id^=vote_details_content_] table>tbody>tr>td:nth-child(3){grid-column:1;grid-row:2;color:var(--hdf-dim)!important;font-size:10.5px!important;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+html body#torrents .sidebar>.box:has(.toggle-vote-details)>[id^=vote_details_content_] table>tbody>tr>td:nth-child(3) *{color:inherit!important;font-size:inherit!important;opacity:1!important}
+html body#torrents .sidebar>.box:has(.toggle-vote-details)>[id^=vote_details_content_] table>tbody>tr>td:nth-child(2)>span{display:inline-block!important;padding:2px 9px!important;border-radius:999px!important;font-size:11px!important;font-weight:800;white-space:nowrap;background:rgba(111,168,134,.16)!important;color:#6fa886!important}
+html body#torrents .sidebar>.box:has(.toggle-vote-details)>[id^=vote_details_content_] table>tbody>tr>td:nth-child(2)>span:is([style*="(255,0,0"i],[style*="(255, 0, 0"i],[style*="#ff0000"i],[style*="#f00;"i],[style*="color: red"i],[style*="color:red"i]){background:rgba(224,96,90,.16)!important;color:#e0605a!important}
+@media (min-width:1100px){html body#torrents #content .thin:has(>.main_column>#torrent_details)>.main_column>table.contentlayout>tbody>tr:nth-child(2)>td:has(table#cast){padding:8px 8px 0!important}
+html body#torrents #content .thin:has(>.main_column>#torrent_details):has(table#cast):has(>.sidebar>#box_artists)>.sidebar>#box_artists{padding:10px 8px 8px!important}
+}
 html body #content>.freeleech-banner{position:relative;box-sizing:border-box;overflow:hidden;margin:0 0 12px!important;padding:8px 20px 8px 40px!important;border:0!important;border-radius:12px!important;text-align:left!important;background:var(--hdf-card-head)!important;box-shadow:var(--hdf-vol)!important;color:var(--hdf-dim)!important;font-size:11.5px!important;line-height:1.55!important;animation:hdf-fl-drop .8s cubic-bezier(.2,.8,.2,1) .15s both}
 html body #content>.freeleech-banner>.banner-text{display:block!important;position:relative;z-index:1;color:inherit!important;font-size:inherit!important;font-weight:400!important}
 html body #content>.freeleech-banner{text-align:center!important;padding-left:20px!important;padding-right:20px!important}
