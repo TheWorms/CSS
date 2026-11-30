@@ -7,6 +7,7 @@ Thèmes CSS (userstyles) par TheWorms.
 | [linuxfr.org](https://linuxfr.org) | Sépia | [installer](https://raw.githubusercontent.com/TheWorms/CSS/main/LinuxFr/sepia.user.css) | [installer](https://raw.githubusercontent.com/TheWorms/CSS/main/LinuxFr/sepia.user.js) (facultatif) |
 | [distrowatch.com](https://distrowatch.com) | Hybride | [installer](https://raw.githubusercontent.com/TheWorms/CSS/main/DistroWatch/distrowatch.user.css) | [installer](https://raw.githubusercontent.com/TheWorms/CSS/main/DistroWatch/distrowatch.user.js) (nécessaire) |
 | HD-F | Metal (corail, bleu, vert, or) | [corail](https://raw.githubusercontent.com/TheWorms/CSS/main/HD-F/metal_corail.user.css) · [bleu](https://raw.githubusercontent.com/TheWorms/CSS/main/HD-F/metal_blue.user.css) · [vert](https://raw.githubusercontent.com/TheWorms/CSS/main/HD-F/metal_green.user.css) · [or](https://raw.githubusercontent.com/TheWorms/CSS/main/HD-F/metal_or.user.css) | — |
+| GdM | Verre poli et footer pro | [installer](https://raw.githubusercontent.com/TheWorms/CSS/main/GdM/gdm.user.css) | — |
 
 ## Installer un thème dans Stylus
 
@@ -57,5 +58,5 @@ Le userscript et le style Stylus d'un même site vont ensemble : installer les d
 ## Fichiers
 
 - `*.user.css` : version Stylus (métadonnées, domaine et mises à jour automatiques).
-- `*.css` : CSS brut, pour un autre gestionnaire de styles ou un copier-coller.
+- `*.css` : CSS brut, pour un autre gestionnaire de styles ou un copier-coller. Pour HD-F et GdM, c'est la feuille de style du site lui-même (sans `@-moz-document`).
 - `*.user.js` : userscript complémentaire.
