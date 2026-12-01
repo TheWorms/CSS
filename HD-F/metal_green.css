@@ -297,7 +297,7 @@ body #premenu .premenu-links-group>a:hover,body #premenu .nav-dropdown:hover>a,b
 body #premenu .nav-dropdown>a::after{content:"";width:5px;height:5px;margin:-2px 0 0 4px;border:solid currentColor;border-width:0 1.5px 1.5px 0;opacity:.55;transform:rotate(45deg)}
 body #premenu .dropdown-submenu{min-width:200px;margin-top:2px;padding:5px;border-color:var(--hdf-accent-soft);border-radius:5px}
 body #premenu .dropdown-submenu a{padding:6px 10px;border-left:2px solid transparent;border-radius:3px;font-size:.88em}
-body #premenu .dropdown-submenu a:hover{border-left-color:var(--hdf-accent);background:var(--hdf-hover)}
+body #premenu .dropdown-submenu a:hover{border-left-color:transparent;background:var(--hdf-hover)}
 body#forums .forum_list>h3,body#forums .thin>h3{display:flex;align-items:center;gap:8px;margin:14px 0 6px;font-size:.98em;font-weight:600}
 body#forums .forum_list>h3::before,body#forums .thin>h3::before{content:"";width:0;height:1em;border-radius:2px;background:var(--hdf-accent)}
 body#forums table.forum_index tr td{padding-top:6px;padding-bottom:6px;vertical-align:middle}
@@ -469,7 +469,7 @@ html body #logo a,html body #logo img,html body #logo{filter:var(--hdf-logo)}
 html body{color:var(--hdf-text)}
 html body #content .header h2,html body #content h2,html body#forums h3,html body#rules h3,html body#rules h4,html body#wiki h3,html body#staff h3,html body#collage h3,html body .box>.head,html body .box .head,html body .box .head>:not(a),html body#collage table.collage_table tr.torrent>td:nth-child(2)>a:first-child,html body#rules .box.rule_table tr:not(.colhead)>td:first-child a,html body#rules .header[style] h2{color:var(--hdf-title)!important}
 html body .box .head a:not(.brackets){color:inherit!important}
-html body#forums h3,html body#rules h3,html body#rules h4,html body#wiki h3,html body#staff h3{border-left-color:var(--hdf-accent)!important}
+html body#forums h3,html body#rules h3,html body#rules h4,html body#wiki h3,html body#staff h3{border-left:0!important}
 html body#collage table.collage_table tr.torrent>td:nth-child(2)>a:first-child{text-decoration:none}
 html body .box,html body .sidebar .box,html body .main_column .box{background:var(--hdf-card)!important;color:var(--hdf-text)}
 html body .box>.head,html body .box .head,html body .colhead_dark,html body table tr.colhead>td,html body table tr.colhead_dark>td{background:var(--hdf-card-head)!important}
@@ -3440,6 +3440,11 @@ html body#inbox #content .thin>.box[id^=post]>.body{font-size:15px!important;lin
 html body#inbox #content .thin>.box[id^=post]>.head>div:first-child>strong a{font-size:14.5px!important}
 html body#inbox #content .thin>.box[id^=post]>.head>div:first-child>*{font-size:12.5px!important}
 html body#inbox #content .thin>.box[id^=post]>.head>div:first-child>.time{font-size:11.5px!important}
+html body#torrents #content table#collages tr:not(.colhead):not(.hidden){background:var(--hdf-field)!important;box-shadow:inset 0 2px 5px rgba(0,0,0,.55),inset 0-1px 0 rgba(255,255,255,.04),0 1px 0 rgba(255,255,255,.06)!important}
+html body#torrents #content table#collages tr:not(.colhead):not(.hidden):hover{background:var(--hdf-btn-bg)!important;box-shadow:var(--hdf-vol-btn)!important}
+html body#torrents #content table#collages tr:not(.colhead):not(.hidden)>td.number_column{background:var(--hdf-btn-bg)!important;box-shadow:var(--hdf-vol-btn)!important;color:var(--hdf-text)!important}
+html body#torrents #content table#collages tr:not(.colhead):not(.hidden):hover>td.number_column{background:var(--hdf-field)!important;box-shadow:inset 0 1px 3px rgba(0,0,0,.5)!important;color:var(--hdf-title)!important}
+html body #content table.forum_post,html body #content table.forum_post>tbody>tr,html body #content table.forum_post>tbody>tr>td,html body #content :is(.bbcode_quote,blockquote,.box.vertical_space[id^=post],.box[id^=post]){border-left-width:0!important;border-left-style:none!important}
 html body #content>.freeleech-banner{position:relative;box-sizing:border-box;overflow:hidden;margin:0 0 12px!important;padding:8px 20px 8px 40px!important;border:0!important;border-radius:12px!important;box-shadow:var(--hdf-vol)!important;font-size:11.5px!important;line-height:1.55!important}
 html body #content>.freeleech-banner>.banner-text{display:block!important;position:relative;z-index:1;color:inherit!important;font-size:inherit!important;font-weight:400!important}
 html body #content>.freeleech-banner{text-align:center!important;padding-left:20px!important;padding-right:20px!important}
