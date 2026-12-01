@@ -3334,6 +3334,38 @@ html body #head #userinfo_right #stats_advent.advent-state-claimed{--tint:#8a94a
 html body #head #userinfo_right #stats_advent.advent-state-claimed>.stat,html body #head #userinfo_right #stats_advent.advent-state-claimed>.stat a{color:var(--hdf-dim)!important;font-weight:600!important;filter:grayscale(1);opacity:.75}
 html body #head #userinfo_right #stats_advent.advent-state-claimed>.stat::before,html body #head #userinfo_right #stats_advent.advent-state-claimed>.stat::after,html body #head #userinfo_right #stats_advent.advent-state-claimed>.stat a::before,html body #head #userinfo_right #stats_advent.advent-state-claimed>.stat a::after{content:none!important;display:none!important}
 html body #head #userinfo_right #stats_advent.advent-state-claimed:hover>.stat,html body #head #userinfo_right #stats_advent.advent-state-claimed:hover>.stat a{opacity:1}
+html body#torrents #content table#torrent_details tr.torrent_row{position:relative!important;cursor:pointer}
+html body#torrents #content table#torrent_details tr.torrent_row span.torrent_info,html body#torrents #content table#torrent_details tr.torrent_row span.torrent_info>a[onclick*=gtoggle]{position:static!important}
+html body#torrents #content table#torrent_details tr.torrent_row span.torrent_info>a[onclick*=gtoggle]::after{content:"";position:absolute;inset:0;z-index:1;border-radius:inherit}
+html body#torrents #content table#torrent_details tr.torrent_row a:not(span.torrent_info>a){position:relative!important;z-index:2}
+html body#torrents #content table#torrent_details tr.torrent_row :is(td.number_column,.team_name,.new-tag,img){pointer-events:none}
+html body#torrents #content table#torrent_details tr.torrent_row:hover{filter:brightness(1.08)}
+html body#inbox #content .thin>*+:is(.box,h3,form,.linkbox){margin-top:12px!important}
+html body#inbox #content .thin>:is(.box,h3,form){margin-bottom:0!important}
+html body#inbox #content .thin>.box[id^=post]{overflow:hidden;padding:0!important;border:0!important;border-radius:14px!important;background:var(--hdf-card-bg)!important;box-shadow:var(--hdf-vol)!important}
+html body#inbox #content .thin>.box[id^=post]>.head{display:flex!important;align-items:center;justify-content:space-between;gap:10px;min-height:44px;padding:6px 12px 6px 16px!important;border:0!important;border-radius:0!important;background:var(--hdf-card-head)!important;box-shadow:inset 0-1px 0 rgba(0,0,0,.3)!important;font-size:12px!important;text-transform:none!important;letter-spacing:0!important}
+html body#inbox #content .thin>.box[id^=post]>.head>div{float:none!important;display:flex;align-items:center;gap:8px;flex-wrap:wrap;color:var(--hdf-dim)!important}
+html body#inbox #content .thin>.box[id^=post]>.head>div:first-child>strong{color:var(--hdf-dim-2)!important;font-weight:600!important}
+html body#inbox #content .thin>.box[id^=post]>.head>div:first-child>strong a{font-weight:800!important;font-size:13px}
+html body#inbox #content .thin>.box[id^=post]>.head .time{color:var(--hdf-dim)!important;font-size:11.5px}
+html body#inbox #content .thin>.box[id^=post]>.head a.brackets{display:inline-flex;align-items:center;height:26px;padding:0 12px!important;border:0!important;border-radius:8px!important;background:var(--hdf-btn-bg)!important;box-shadow:var(--hdf-vol-btn)!important;color:var(--hdf-text)!important;font-size:11.5px!important;font-weight:600!important;letter-spacing:0!important;text-transform:none!important;text-decoration:none!important}
+html body#inbox #content .thin>.box[id^=post]>.head a.brackets::before,html body#inbox #content .thin>.box[id^=post]>.head a.brackets::after{content:none!important}
+html body#inbox #content .thin>.box[id^=post]>.head a.brackets:hover{background:var(--hdf-field)!important;box-shadow:var(--hdf-btn-in)!important;color:var(--hdf-title)!important}
+html body#inbox #content .thin>.box[id^=post]>.head span[id^=pm_like_button_] a.brackets::before{content:"♡"!important;margin-right:6px;color:var(--hdf-title);font-size:13px}
+html body#inbox #content .thin>.box[id^=post]:has(.pm_likes_container:not([style*=none]) a[href*="user.php"])>.head span[id^=pm_like_button_] a.brackets{background:linear-gradient(180deg,color-mix(in srgb,#e0605a 30%,#38414d),color-mix(in srgb,#e0605a 16%,#2f3640))!important;color:#f6d0cc!important}
+html body#inbox #content .thin>.box[id^=post]:has(.pm_likes_container:not([style*=none]) a[href*="user.php"])>.head span[id^=pm_like_button_] a.brackets::before{content:"♥"!important;display:inline-block;color:#ff4d5e!important;text-shadow:0 0 6px rgba(255,77,94,.75);animation:hdf-heartbeat 1.4s ease-in-out infinite}
+html body#inbox #content .thin>.box[id^=post]>.body{padding:14px 18px 16px!important;color:var(--hdf-text)!important;font-size:13px!important;line-height:1.65!important}
+html body#inbox #content .thin>.box[id^=post] .pm_likes_container:not([style*=none]){margin-top:12px;padding:8px 12px;border-radius:9px;background:var(--hdf-field);box-shadow:inset 0 2px 5px rgba(0,0,0,.55),inset 0-1px 0 rgba(255,255,255,.04),0 1px 0 rgba(255,255,255,.06);color:var(--hdf-dim-2);font-size:12px}
+html body#inbox #content .thin>h3{display:flex!important;align-items:center;min-height:40px;padding:0 16px!important;border-radius:10px;background:var(--hdf-field);box-shadow:inset 0 2px 5px rgba(0,0,0,.55),inset 0-1px 0 rgba(255,255,255,.04),0 1px 0 rgba(255,255,255,.06);color:var(--hdf-title)!important;font-size:11px!important;font-weight:700!important;letter-spacing:.09em;text-transform:uppercase}
+html body#inbox #content .thin>h3>div{display:block!important}
+html body#inbox #content .thin>h3 #smiley_container{display:none!important}
+html body#inbox #content .thin>form#messageform:has(>#reply_box){display:block!important}
+html body#inbox #content .thin #reply_box{box-sizing:border-box;width:100%!important;padding:14px!important}
+html body#inbox #content .thin #reply_box :is(.wysibb,.textarea_wrap,.field_div,textarea){box-sizing:border-box!important;width:100%!important;max-width:none!important}
+html body#inbox #content .thin #reply_box #buttons{display:flex;justify-content:center;gap:10px;margin-top:12px}
+html body#inbox #content .thin form.manage_form>.box.pad{padding:12px 16px!important}
+html body#inbox #content .thin form.manage_form>br{display:none!important}
+html body#inbox #content .thin form.manage_form>.linkbox{margin:12px 0 0!important}
 html body #content>.freeleech-banner{position:relative;box-sizing:border-box;overflow:hidden;margin:0 0 12px!important;padding:8px 20px 8px 40px!important;border:0!important;border-radius:12px!important;box-shadow:var(--hdf-vol)!important;font-size:11.5px!important;line-height:1.55!important}
 html body #content>.freeleech-banner>.banner-text{display:block!important;position:relative;z-index:1;color:inherit!important;font-size:inherit!important;font-weight:400!important}
 html body #content>.freeleech-banner{text-align:center!important;padding-left:20px!important;padding-right:20px!important}
