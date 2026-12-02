@@ -1,7 +1,7 @@
 /* ==UserStyle==
 @name           HD-F Metal Corail
 @namespace      github.com/TheWorms/CSS
-@version        1.0.160
+@version        1.0.164
 @description    Thème sombre « metal » pour hdf.world, accent corail
 @author         TheWorms
 @homepageURL    https://github.com/TheWorms/CSS
@@ -3342,6 +3342,12 @@ html body #head #userinfo_right .stat-item{position:relative!important;cursor:po
 html body #head #userinfo_right .stat-item>a:first-child::after{content:"";position:absolute;inset:0;z-index:1;border-radius:inherit}
 html body #head #userinfo_right .stat-item>.stat{pointer-events:none}
 html body #head #userinfo_right #stats_advent,html body #head #userinfo_right #stats_advent *{text-decoration:none!important}
+html body #head #userinfo_right .stat-item>a:first-child{display:block;box-sizing:border-box;white-space:nowrap;text-align:center;line-height:1.15}
+html body #head #userinfo_right #stats_advent>a:first-child{font-size:0!important;letter-spacing:0!important}
+html body #head #userinfo_right #stats_advent>a:first-child::before{content:"Calendrier\a de l'Avent";white-space:pre;font-size:9.5px;line-height:1.15;letter-spacing:.04em}
+html body #head #userinfo_right #stats_advent{flex-grow:1.35!important;justify-content:center!important}
+html body #head #userinfo_right .stat-item{justify-content:center!important}
+html body #head #userinfo_right #stats_advent.advent-state-claimed>.stat,html body #head #userinfo_right #stats_advent.advent-state-claimed>.stat a{opacity:1!important;color:var(--hdf-dim-2)!important}
 html body #head #userinfo_right #stats_advent.advent-state-claimed{--tint:#8a94a3}
 html body #head #userinfo_right #stats_advent.advent-state-claimed>.stat,html body #head #userinfo_right #stats_advent.advent-state-claimed>.stat a{color:var(--hdf-dim)!important;font-weight:600!important;filter:grayscale(1);opacity:.75}
 html body #head #userinfo_right #stats_advent.advent-state-claimed>.stat::before,html body #head #userinfo_right #stats_advent.advent-state-claimed>.stat::after,html body #head #userinfo_right #stats_advent.advent-state-claimed>.stat a::before,html body #head #userinfo_right #stats_advent.advent-state-claimed>.stat a::after{content:none!important;display:none!important}
@@ -3589,7 +3595,7 @@ body#index .torrent-nav-controls{display:none}
 @media (max-width:1100px){html body #head{grid-template-columns:auto minmax(0,1fr)!important;grid-template-areas:"logo logo""user stats"!important;row-gap:var(--hdf-head-gap, 12px)!important}
 html body #head #logo_container{grid-area:logo!important;min-height:70px!important}
 html body #head #userinfo_left{grid-area:user!important}
-html body #head #userinfo_right{grid-area:stats!important}
+html body #head #userinfo_right{grid-area:stats!important;width:auto!important;justify-self:stretch!important}
 html body #head #userinfo_right .user-stats-currency{width:100%!important;justify-content:stretch!important}
 html body #head #userinfo_right .stat-item{flex:1 1 0!important;min-width:0!important}
 html body#index #content table.horizontal-torrent-list tr.torrent{grid-auto-columns:calc((100% - 4*var(--hdf-card-gap))/5)!important}
