@@ -1,7 +1,7 @@
 /* ==UserStyle==
 @name           HD-F Metal Corail
 @namespace      github.com/TheWorms/CSS
-@version        1.0.144
+@version        1.0.160
 @description    Thème sombre « metal » pour hdf.world, accent corail
 @author         TheWorms
 @homepageURL    https://github.com/TheWorms/CSS
@@ -3434,11 +3434,11 @@ html body#torrents #content #torrent_details tr.edition>td.edition_info a,html b
 html body#torrents #content #torrent_details tr.edition{margin-top:12px!important}
 html body #premenu .premenu-links-group>a,html body #premenu .premenu-links-group>.nav-dropdown>a,html body #premenu .premenu-links-group>li>a{font-size:12.5px!important}
 html body#torrents #torrent_comments table.forum_post tr.colhead_dark>td{padding:8px 14px!important;font-size:11.5px!important}
-html body#torrents #torrent_comments table.forum_post td.avatar{width:92px!important;min-width:0!important;max-width:92px!important;padding:12px!important}
-html body#torrents #torrent_comments table.forum_post td.avatar img{width:68px!important;max-width:68px!important;height:auto!important;max-height:102px!important;object-fit:cover}
+html body#torrents #torrent_comments table.forum_post td.avatar{width:130px!important;min-width:0!important;max-width:130px!important;padding:12px!important}
+html body#torrents #torrent_comments table.forum_post td.avatar img{width:100%!important;max-width:100%!important;height:auto!important;max-height:160px!important;object-fit:cover}
 html body#torrents #torrent_comments table.forum_post td.body{padding:12px 16px!important;font-size:13.5px!important;line-height:1.6!important}
 html body#torrents #torrent_comments table.forum_post td.body>div{font-size:inherit!important;line-height:inherit!important}
-html body#torrents #torrent_comments table.forum_post col.col_avatar{width:92px!important}
+html body#torrents #torrent_comments table.forum_post col.col_avatar{width:130px!important}
 html body :is(.autocomplete-suggestions,ul.autocomplete,div.autocomplete,[id$=_autocomplete],[id$=complete]:is(ul,div)){box-sizing:border-box;margin-top:6px!important;padding:6px!important;border:0!important;border-radius:12px!important;background:#2a3038!important;box-shadow:var(--hdf-vol),0 12px 30px rgba(0,0,0,.55)!important;color:var(--hdf-text)!important;overflow-y:auto;scrollbar-width:thin}
 html body :is(.autocomplete-suggestions,ul.autocomplete,div.autocomplete,[id$=_autocomplete],[id$=complete]:is(ul,div))>:is(.autocomplete-suggestion,li,div){display:flex!important;align-items:center;gap:10px;margin:0!important;padding:5px 8px!important;border:0!important;border-radius:9px!important;background:0 0!important;color:var(--hdf-text)!important;font-size:12.5px!important;line-height:1.3;cursor:pointer}
 html body :is(.autocomplete-suggestions,ul.autocomplete,div.autocomplete,[id$=_autocomplete],[id$=complete]:is(ul,div))>:is(.autocomplete-suggestion,li,div)+*{margin-top:2px!important}
@@ -3457,6 +3457,72 @@ html body#torrents #content table#collages tr:not(.colhead):not(.hidden):hover{b
 html body#torrents #content table#collages tr:not(.colhead):not(.hidden)>td.number_column{background:var(--hdf-btn-bg)!important;box-shadow:var(--hdf-vol-btn)!important;color:var(--hdf-text)!important}
 html body#torrents #content table#collages tr:not(.colhead):not(.hidden):hover>td.number_column{background:var(--hdf-field)!important;box-shadow:inset 0 1px 3px rgba(0,0,0,.5)!important;color:var(--hdf-title)!important}
 html body #content table.forum_post,html body #content table.forum_post>tbody>tr,html body #content table.forum_post>tbody>tr>td,html body #content :is(.bbcode_quote,blockquote,.box.vertical_space[id^=post],.box[id^=post]){border-left-width:0!important;border-left-style:none!important}
+html body #content div.bbcode_hide{position:relative;display:flex!important;flex-wrap:wrap;box-sizing:border-box;width:100%!important;max-width:none!important;min-height:42px;float:none!important;align-items:center;justify-content:center;gap:8px;margin:8px 0!important;padding:8px 10px!important;border:0!important;border-radius:10px;background:var(--hdf-field)!important;box-shadow:inset 0 2px 5px rgba(0,0,0,.55),inset 0-1px 0 rgba(255,255,255,.04),0 1px 0 rgba(255,255,255,.06);font-size:0!important;transition:background-color .15s,box-shadow .15s}
+html body #content div.bbcode_hide>*{font-size:13px!important}
+html body #content div.bbcode_hide>strong{position:absolute;top:8px;left:12px;max-width:calc(50% - 60px);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;line-height:26px;color:var(--hdf-dim-2)!important;font-weight:700;pointer-events:none}
+html body #content div.bbcode_hide>strong::before{content:"🔒 ";font-size:11px}
+html body #content div.bbcode_hide>a[onclick*=spoiler]{display:inline-flex;align-items:center;justify-content:center;height:26px;margin:0 auto!important;padding:0 18px!important;border:0!important;border-radius:8px!important;background:var(--hdf-btn-bg)!important;box-shadow:var(--hdf-vol-btn)!important;color:var(--hdf-text)!important;font-size:0!important;text-decoration:none!important;cursor:pointer}
+html body #content div.bbcode_hide>a[onclick*=spoiler]::before{content:"Voir";font-size:11.5px;font-weight:700}
+html body #content div.bbcode_hide>a[onclick*=spoiler]::after{content:"";position:absolute;top:0;left:0;right:0;height:42px;z-index:1;border-radius:10px;cursor:pointer}
+html body #content div.bbcode_hide:has(>blockquote.spoiler:not(.hidden))>a[onclick*=spoiler]::before{content:"Masquer"}
+html body #content div.bbcode_hide:has(>blockquote.spoiler.hidden){background:var(--hdf-btn-bg)!important;box-shadow:var(--hdf-vol-btn)!important}
+html body #content div.bbcode_hide:has(>blockquote.spoiler.hidden)>a[onclick*=spoiler]{background:var(--hdf-field)!important;box-shadow:inset 0 2px 5px rgba(0,0,0,.55),inset 0-1px 0 rgba(255,255,255,.04),0 1px 0 rgba(255,255,255,.06)!important}
+html body #content div.bbcode_hide:has(>blockquote.spoiler.hidden):hover{background:var(--hdf-field)!important;box-shadow:var(--hdf-btn-in)!important}
+html body #content div.bbcode_hide:has(>blockquote.spoiler.hidden):hover>a[onclick*=spoiler]{background:var(--hdf-btn-bg)!important;box-shadow:var(--hdf-vol-btn)!important;color:var(--hdf-title)!important}
+html body #content div.bbcode_hide:has(>blockquote.spoiler:not(.hidden))>a[onclick*=spoiler]:hover{background:var(--hdf-field)!important;box-shadow:var(--hdf-btn-in)!important;color:var(--hdf-title)!important}
+html body #content div.bbcode_hide>blockquote.spoiler{flex:1 0 100%;box-sizing:border-box;margin:2px 0 0!important;padding:10px 12px!important;border:0!important;border-radius:8px;background:var(--hdf-card-bg)!important;box-shadow:var(--hdf-vol-btn)!important;color:var(--hdf-text)!important;font-size:13px!important;line-height:1.6}
+html body #content div.bbcode_hide>blockquote.spoiler.hidden{display:none!important}
+html body #content table.forum_post>tbody>tr>td.body{max-width:none!important}
+html body #content table.forum_post>tbody>tr>td.body>div,html body #content table.forum_post>tbody>tr>td.body :is(.bbcode_quote,blockquote,[class*=quote i],.spoiler,pre,.codeBox){box-sizing:border-box!important;width:auto!important;max-width:none!important}
+html body #content table.forum_post>tbody>tr>td.body :is(.bbcode_quote,blockquote:not(.hidden),[class*=quote-collapse i],[class*=quote_collapse i],[class*=collapsed i]){display:block!important;width:100%!important;float:none!important}
+html body #content table.forum_post>tbody>tr>td.body .bbcode_quote>:is(.bbcode_quote_body,blockquote){width:100%!important}
+html body #content#content#content .bbcode_quote{--hdf-q-flat:#1f242c;position:relative;box-sizing:border-box;margin:12px 0!important;padding:0!important;border:0!important;border-radius:12px!important;background:var(--hdf-field)!important;box-shadow:inset 0 2px 5px rgba(0,0,0,.55),inset 0-1px 0 rgba(255,255,255,.04),0 1px 0 rgba(255,255,255,.06)!important}
+html body #content#content#content .bbcode_quote .bbcode_quote,html body #content#content#content .bbcode_quote .bbcode_quote .bbcode_quote .bbcode_quote .bbcode_quote{--hdf-q-flat:#38414d;background:var(--hdf-btn-bg)!important;box-shadow:var(--hdf-vol-btn)!important}
+html body #content#content#content .bbcode_quote .bbcode_quote .bbcode_quote{--hdf-q-flat:#1f242c;background:var(--hdf-field)!important;box-shadow:inset 0 2px 5px rgba(0,0,0,.55),inset 0-1px 0 rgba(255,255,255,.04),0 1px 0 rgba(255,255,255,.06)!important}
+html body #content#content#content .bbcode_quote>.bbcode_quote_header{display:flex!important;align-items:center;gap:6px;min-height:0;margin:0!important;padding:9px 14px 0!important;border:0!important;background:0 0!important;box-shadow:none!important;color:var(--hdf-dim)!important;font-size:12px!important;font-weight:600;line-height:1.3}
+html body #content#content#content .bbcode_quote:has(>.bbcode_quote_toggle)>.bbcode_quote_header{padding-right:210px!important}
+html body #content#content#content .bbcode_quote>.bbcode_quote_header::before{content:"❝";flex:none;color:var(--hdf-title);font-size:18px;line-height:1}
+html body #content#content#content .bbcode_quote>.bbcode_quote_header a.bbcode_quote_link{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--hdf-dim)!important;text-decoration:none!important;font-weight:600}
+html body #content#content#content .bbcode_quote>.bbcode_quote_header a.bbcode_quote_link strong.quoteheader{color:var(--hdf-title)!important;font-weight:800}
+html body #content#content#content .bbcode_quote>.bbcode_quote_header a.bbcode_quote_link:hover strong.quoteheader{text-decoration:underline}
+html body #content#content#content .bbcode_quote>blockquote.bbcode_quote_body{position:relative;margin:0!important;padding:6px 14px 14px!important;border:0!important;border-radius:0 0 12px 12px!important;background:0 0!important;box-shadow:none!important;color:var(--hdf-text)!important;font-size:inherit!important;font-style:normal!important;line-height:1.6}
+html body #content#content#content .bbcode_quote img.scale_image{max-width:min(100%,700px)!important;height:auto!important;border-radius:8px}
+html body #content#content#content .bbcode_quote.bbcode_quote_collapsed>blockquote.bbcode_quote_body{-webkit-mask:none!important;mask:none!important}
+html body #content#content#content .bbcode_quote.bbcode_quote_collapsed>blockquote.bbcode_quote_body::after{content:"";position:absolute;left:0;right:0;bottom:0;height:56px;border-radius:0 0 12px 12px;background:linear-gradient(180deg,transparent,var(--hdf-q-flat));pointer-events:none}
+html body #content#content#content .bbcode_quote>button.bbcode_quote_toggle{position:absolute!important;top:7px;right:10px;z-index:2;display:inline-flex!important;align-items:center;gap:5px;width:auto!important;height:24px!important;margin:0!important;padding:0 11px!important;border:0!important;outline:0!important;border-radius:7px!important;background:var(--hdf-btn-bg)!important;box-shadow:var(--hdf-vol-btn)!important;color:var(--hdf-dim)!important;font:inherit;font-size:11px!important;font-weight:700!important;line-height:1!important;text-transform:none!important;letter-spacing:0!important;cursor:pointer}
+html body #content#content#content .bbcode_quote .bbcode_quote>button.bbcode_quote_toggle{background:var(--hdf-field)!important;box-shadow:inset 0 2px 5px rgba(0,0,0,.55),inset 0-1px 0 rgba(255,255,255,.04),0 1px 0 rgba(255,255,255,.06)!important}
+html body #content#content#content .bbcode_quote .bbcode_quote .bbcode_quote>button.bbcode_quote_toggle{background:var(--hdf-btn-bg)!important;box-shadow:var(--hdf-vol-btn)!important}
+html body #content#content#content .bbcode_quote>button.bbcode_quote_toggle::before{content:"▾";color:var(--hdf-title);font-size:11px}
+html body #content#content#content .bbcode_quote>button.bbcode_quote_toggle[aria-expanded=true]::before{content:"▴"}
+html body #content#content#content .bbcode_quote>button.bbcode_quote_toggle:is(:hover,:focus-visible){background:var(--hdf-field)!important;box-shadow:var(--hdf-btn-in)!important;color:var(--hdf-title)!important}
+html body #content#content#content table.forum_post>tbody>tr>td.body{max-width:none!important}
+html body #content#content table.forum_post>tbody>tr:has(>td.body){display:flex!important;align-items:stretch}
+html body #content table.forum_post>tbody>tr:has(>td.body)>td.avatar{flex:0 0 auto!important;box-sizing:border-box;width:150px}
+html body #content#content table.forum_post>tbody>tr:has(>td.body)>td.body{display:block!important;flex:1 1 0!important;min-width:0!important;width:auto!important}
+html body #content#content#content table.forum_post>tbody>tr>td.body>div,html body #content#content#content table.forum_post>tbody>tr>td.body>div[id^=content],html body #content#content#content table.forum_post>tbody>tr>td.body :has(.bbcode_quote):not(table,tbody,thead,tr,td,th,.bbcode_quote,blockquote),html body #content#content#content table.forum_post>tbody>tr>td.body .bbcode_quote,html body #content#content#content table.forum_post>tbody>tr>td.body .bbcode_quote>blockquote.bbcode_quote_body{display:block!important;box-sizing:border-box!important;width:100%!important;min-width:0!important;max-width:none!important;float:none!important}
+html body #content#content table.forum_post{display:block!important}
+html body #content#content table.forum_post>colgroup{display:none!important}
+html body #content#content table.forum_post>tbody{display:block!important;width:100%!important}
+html body #content#content table.forum_post>tbody>tr.colhead_dark{display:flex!important}
+html body #content#content table.forum_post>tbody>tr.colhead_dark>td{display:flex!important;flex:1 1 auto;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;box-sizing:border-box;min-width:0;width:auto!important;max-width:none!important}
+html body #content#content table.forum_post>tbody>tr.colhead_dark>td>div{float:none!important}
+html body #content#content table.forum_post>tbody>tr.colhead_dark>td>div[id^=bar]{margin-left:auto!important}
+html body #content#content table.forum_post>tbody>tr[id^=thanks_row]:not([style*=none]){display:flex!important}
+html body #content#content table.forum_post>tbody>tr[id^=thanks_row]>td{flex:0 0 auto;box-sizing:border-box}
+html body #content#content table.forum_post>tbody>tr[id^=thanks_row]>td:last-child{flex:1 1 0;min-width:0;max-width:none!important}
+html body#torrents #content#content #torrent_comments table.forum_post tr.colhead_dark>td,html body#torrents #content#content #torrent_comments table.forum_post tr.colhead_dark>td *{text-transform:none!important;letter-spacing:0!important}
+html body#torrents #content#content #torrent_comments table.forum_post tr.colhead_dark>td>div:first-child{display:flex!important;align-items:center;flex-wrap:wrap;gap:8px;color:var(--hdf-dim)!important}
+html body#torrents #content#content #torrent_comments table.forum_post tr.colhead_dark a.post_id{color:var(--hdf-dim)!important;text-decoration:none!important;font-weight:400!important}
+html body#torrents #content#content #torrent_comments table.forum_post tr.colhead_dark>td>div:first-child>strong{display:inline-flex!important;align-items:center;gap:6px;padding:3px 11px 3px 4px!important;border-radius:999px;background:rgba(0,0,0,.3);box-shadow:inset 0 1px 3px rgba(0,0,0,.6),0 1px 0 rgba(255,255,255,.06);color:var(--hdf-dim-2)!important;font-size:11px!important;font-weight:600!important}
+html body#torrents #content#content #torrent_comments table.forum_post tr.colhead_dark>td>div:first-child>strong>a{padding:0 6px;font-size:13px!important;font-weight:700!important;text-decoration:none!important}
+html body#torrents #content#content #torrent_comments table.forum_post tr.colhead_dark span.time{color:var(--hdf-dim)!important;font-size:11px!important}
+html body#torrents #content#content #torrent_comments table.forum_post td.avatar>div:first-child{box-sizing:border-box;width:100%!important;max-width:100%!important;padding:4px!important}
+html body#torrents #content#content #torrent_comments table.forum_post td.avatar>div:first-child img{display:block;width:100%!important;max-width:100%!important;height:auto!important;border-radius:8px!important}
+html body#torrents #content#content #torrent_comments table.forum_post td.avatar>.user_stats{box-sizing:border-box;width:100%!important;margin:8px 0 0!important;padding:6px 4px!important;text-align:center;font-size:10px!important;line-height:1.35}
+html body#torrents #content#content #torrent_comments table.forum_post td.avatar>.user_stats>div{display:block!important;margin:0 0 4px!important}
+html body#torrents #content#content #torrent_comments table.forum_post td.avatar>.user_stats>div:last-child{margin-bottom:0!important}
+html body#torrents #content#content #torrent_comments table.forum_post td.avatar>.user_stats>div>span{display:block}
+html body#torrents #content#content #torrent_comments table.forum_post td.avatar>.user_stats>div>span+span{color:var(--hdf-title)!important;font-weight:700}
 html body #content>.freeleech-banner{position:relative;box-sizing:border-box;overflow:hidden;margin:0 0 12px!important;padding:8px 20px 8px 40px!important;border:0!important;border-radius:12px!important;box-shadow:var(--hdf-vol)!important;font-size:11.5px!important;line-height:1.55!important}
 html body #content>.freeleech-banner>.banner-text{display:block!important;position:relative;z-index:1;color:inherit!important;font-size:inherit!important;font-weight:400!important}
 html body #content>.freeleech-banner{text-align:center!important;padding-left:20px!important;padding-right:20px!important}
