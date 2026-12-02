@@ -1468,12 +1468,12 @@ html body#upload [class*=jAutochecklist] li{background:0 0!important;color:var(-
 html body#upload [class*=jAutochecklist] li:hover{background:var(--hdf-card-hover)!important;color:var(--hdf-title)!important}
 html body#upload [class*=jAutochecklist] li:is(.selected,[class*=checked],[class*=selected]){color:var(--hdf-title)!important}
 html body#upload [class*=jAutochecklist] [class*=selected]:not(li){background:var(--hdf-field)!important;color:var(--hdf-title)!important;border:0!important;border-radius:999px!important;box-shadow:inset 0 2px 4px rgba(0,0,0,.6)!important}
-html body #gazelle-toast-container{gap:10px!important}
-html body #gazelle-toast-container .gazelle-toast{position:relative;display:flex!important;flex-direction:column;gap:10px;min-width:280px;max-width:360px;box-sizing:border-box;padding:12px 14px 12px 18px!important;border:0!important;border-radius:14px!important;background:var(--hdf-card-bg)!important;background-image:none!important;box-shadow:var(--hdf-vol),0 12px 28px rgba(0,0,0,.55)!important;color:var(--hdf-text)!important;font-size:13px!important;line-height:1.45!important;pointer-events:auto;overflow:hidden}
-html body #gazelle-toast-container .gazelle-toast::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:#d8b04a}
-html body #gazelle-toast-container .gazelle-toast.toast-success::before{background:#7fd17f}
-html body #gazelle-toast-container .gazelle-toast:is(.toast-error,.toast-danger)::before{background:#e07a7a}
-html body #gazelle-toast-container .gazelle-toast:is(.toast-warning,.toast-warn)::before{background:#d8b04a}
+html body #gazelle-toast-container{position:fixed!important;top:12px!important;right:12px!important;bottom:auto!important;left:auto!important;z-index:10000!important;display:flex!important;flex-direction:column!important;justify-content:flex-start!important;align-items:flex-end;gap:10px!important}
+html body #gazelle-toast-container .gazelle-toast{position:relative;display:flex!important;flex-direction:column;gap:10px;min-width:280px;max-width:360px;box-sizing:border-box;padding:12px 14px!important;border:0!important;border-radius:14px!important;background:var(--hdf-card-bg)!important;background-image:none!important;box-shadow:var(--hdf-vol),0 12px 28px rgba(0,0,0,.55)!important;color:var(--hdf-text)!important;font-size:13px!important;line-height:1.45!important;pointer-events:auto;overflow:hidden}
+html body #gazelle-toast-container .gazelle-toast::before{content:none!important}
+html body #gazelle-toast-container .gazelle-toast.toast-success .toast-content>:first-child{color:#6fa886!important}
+html body #gazelle-toast-container .gazelle-toast:is(.toast-error,.toast-danger) .toast-content>:first-child{color:#e0605a!important}
+html body #gazelle-toast-container .gazelle-toast:is(.toast-warning,.toast-warn) .toast-content>:first-child{color:#d8b04a!important}
 html body #gazelle-toast-container .gazelle-toast>:not(button){background:0 0!important;background-image:none!important;border:0!important;box-shadow:none!important;padding:0!important;margin:0!important;border-radius:0!important;min-width:0}
 html body #gazelle-toast-container .toast-content{display:flex!important;align-items:flex-start;gap:10px;padding-right:26px!important}
 html body #gazelle-toast-container .toast-content *{background:0 0!important;box-shadow:none!important;border:0!important}
@@ -3517,6 +3517,8 @@ html body#torrents #content#content #torrent_comments table.forum_post td.avatar
 html body#torrents #content#content #torrent_comments table.forum_post td.avatar>.user_stats>div:last-child{margin-bottom:0!important}
 html body#torrents #content#content #torrent_comments table.forum_post td.avatar>.user_stats>div>span{display:block}
 html body#torrents #content#content #torrent_comments table.forum_post td.avatar>.user_stats>div>span+span{color:var(--hdf-title)!important;font-weight:700}
+html body #content#content#content table.forum_post:has(:is(tr,td)[id^=thanks]:not([id*=click]) a[href*="user.php"]) span[id^=thanks][id*=_click] a.brackets:not([onclick*="'remove'"]):not([href*=report]):hover{background:var(--hdf-btn-bg)!important;box-shadow:var(--hdf-vol-btn)!important;color:var(--hdf-text)!important}
+html body #content#content#content table.forum_post:has(:is(tr,td)[id^=thanks]:not([id*=click]) a[href*="user.php"]) span[id^=thanks][id*=_click] a.brackets:not([onclick*="'remove'"]):not([href*=report]):hover::before{content:"♡"!important;color:var(--hdf-dim)!important;text-shadow:none!important;animation:none!important;transform:none!important}
 html body #content>.freeleech-banner{position:relative;box-sizing:border-box;overflow:hidden;margin:0 0 12px!important;padding:8px 20px 8px 40px!important;border:0!important;border-radius:12px!important;box-shadow:var(--hdf-vol)!important;font-size:11.5px!important;line-height:1.55!important}
 html body #content>.freeleech-banner>.banner-text{display:block!important;position:relative;z-index:1;color:inherit!important;font-size:inherit!important;font-weight:400!important}
 html body #content>.freeleech-banner{text-align:center!important;padding-left:20px!important;padding-right:20px!important}
